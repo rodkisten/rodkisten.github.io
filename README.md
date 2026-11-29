@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 26 open PRs, 4 healthy, 4 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 25 open PRs, 4 healthy, 4 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -10,9 +10,9 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/orb) · [All PRs](https://github.com/rodkisten/orb/pulls) · [Issues](https://github.com/rodkisten/orb/issues) · [Actions](https://github.com/rodkisten/orb/actions)
 
-**Pull requests:** rodkisten/orb#28 · rodkisten/orb#13 · rodkisten/orb#11 · rodkisten/orb#6 · rodkisten/orb#5
+**Pull requests:** rodkisten/orb#38 · rodkisten/orb#13 · rodkisten/orb#6 · rodkisten/orb#5
 
-**Recent workflows:** [🪐 ORB · CI · feat(mcp): GitHub foundation \[deploy:api\] · failure](https://github.com/rodkisten/orb/actions/runs/46215254990) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/46215250905) · [🪐 ORB · PR preview · failure](https://github.com/rodkisten/orb/actions/runs/46215190045)
+**Recent workflows:** [🪐 ORB · Production · Auto · fix: preserve commit identities across deployments \[deploy:api\] (#30) \* fix(mcp): persis · success](https://github.com/rodkisten/orb/actions/runs/46268837659) · [🪐 ORB · PR preview · success](https://github.com/rodkisten/orb/actions/runs/46268772967) · [🪐 ORB · CI · fix: preserve commit identities across deployments \[deploy:api\] (#30) \* fix(mcp): persist commit identi · success](https://github.com/rodkisten/orb/actions/runs/46268772524)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
@@ -34,9 +34,9 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/userscripts-cf) · [All PRs](https://github.com/rodkisten/userscripts-cf/pulls) · [Issues](https://github.com/rodkisten/userscripts-cf/issues) · [Actions](https://github.com/rodkisten/userscripts-cf/actions)
 
-**Pull requests:** rodkisten/userscripts-cf#153 · rodkisten/userscripts-cf#138 · rodkisten/userscripts-cf#135
+**Pull requests:** rodkisten/userscripts-cf#155 · rodkisten/userscripts-cf#153 · rodkisten/userscripts-cf#138 · rodkisten/userscripts-cf#135
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/46221567031) · [🧪 US · Validate & Preview · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/46212423251) · [🚀 Release · patch · main · success](https://github.com/rodkisten/userscripts-cf/actions/runs/46212423246)
+**Recent workflows:** [🚀 Release · patch · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/46290743660) · [🧪 US · Validate & Preview · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/46290743633) · [.github/workflows/pr-checkbox-runner.yml · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/46281997559)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
@@ -74,9 +74,9 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/github) · [All PRs](https://github.com/rodkisten/github/pulls) · [Issues](https://github.com/rodkisten/github/issues) · [Actions](https://github.com/rodkisten/github/actions)
 
-**Pull requests:** rodkisten/github#18 · rodkisten/github#17 · rodkisten/github#11
+**Pull requests:** rodkisten/github#17 · rodkisten/github#11
 
-**Recent workflows:** [🧪 Validate TypeScript Actions · success](https://github.com/rodkisten/github/actions/runs/46210076294) · [🚀 \[main\] · refactor(cmd): remove redundant src/node-ci/runner.ts \[deploy\] · success](https://github.com/rodkisten/github/actions/runs/46210076149) · [🧪 Validate TypeScript Actions · success](https://github.com/rodkisten/github/actions/runs/46185195076)
+**Recent workflows:** [🚀 \[main\] · Merge pull request #20 from rodkisten/fix/retain-module-eexist Fix immutable module retention EEXIST · success](https://github.com/rodkisten/github/actions/runs/46266592334) · [🧪 Validate TypeScript Actions · success](https://github.com/rodkisten/github/actions/runs/46266592333) · [🧪 Validate TypeScript Actions · success](https://github.com/rodkisten/github/actions/runs/46185195076)
 
 <a href="https://github.com/rodkisten/ejc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ejc-dark.svg"><img alt="EJC project status" src="assets/projects/ejc-light.svg" width="800"></picture></a>
 
