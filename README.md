@@ -12,7 +12,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/orb#38 · rodkisten/orb#13 · rodkisten/orb#6 · rodkisten/orb#5
 
-**Recent workflows:** [🪐 ORB · CI · feat(host-agent): migrate self-update to rod user service · success](https://github.com/rodkisten/orb/actions/runs/46313109767) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/46313109728) · [🪐 Host · orb · build · failure](https://github.com/rodkisten/orb/actions/runs/46312931101)
+**Recent workflows:** [🪐 ORB · Production · Manual (all) · failure](https://github.com/rodkisten/orb/actions/runs/46336942464) · [🪐 ORB · CI · feat(host-agent): migrate self-update to rod user service · success](https://github.com/rodkisten/orb/actions/runs/46313109767) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/46313109728)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
@@ -36,7 +36,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#155 · rodkisten/userscripts-cf#153 · rodkisten/userscripts-cf#138 · rodkisten/userscripts-cf#135
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/46313664208) · [🚀 Release · patch · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/46291478322) · [🧪 US · Validate & Preview · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/46291478243)
+**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/46346795350) · [🚀 Release · patch · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/46291478322) · [🧪 US · Validate & Preview · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/46291478243)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
