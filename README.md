@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 22 open PRs, 1 healthy, 7 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 20 open PRs, 1 healthy, 7 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -12,7 +12,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/orb#38 · rodkisten/orb#13 · rodkisten/orb#6 · rodkisten/orb#5
 
-**Recent workflows:** [🪐 ORB · Production · Manual (all) · failure](https://github.com/rodkisten/orb/actions/runs/46336942464) · [🪐 ORB · CI · feat(host-agent): migrate self-update to rod user service · success](https://github.com/rodkisten/orb/actions/runs/46313109767) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/46313109728)
+**Recent workflows:** [🪐 ORB · CI · fix: soundgasm audio · failure](https://github.com/rodkisten/orb/actions/runs/46491575581) · [🪐 ORB · Maintenance · failure](https://github.com/rodkisten/orb/actions/runs/46491575572) · [🪐 ORB · Production · Auto · fix(vps): resolve deployment symlinks and Debian system tools \[deploy\] · failure](https://github.com/rodkisten/orb/actions/runs/46479030809)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
@@ -20,7 +20,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/jardim#36 · rodkisten/jardim#24
 
-**Recent workflows:** [🚀 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/46302116078) · [🌱 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/46302116069) · [🌱 Jardim · 34/merge · pull\_request · failure](https://github.com/rodkisten/jardim/actions/runs/46299880681)
+**Recent workflows:** [🌱 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/46388988608) · [🚀 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/46388988584)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -34,9 +34,9 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/userscripts-cf) · [All PRs](https://github.com/rodkisten/userscripts-cf/pulls) · [Issues](https://github.com/rodkisten/userscripts-cf/issues) · [Actions](https://github.com/rodkisten/userscripts-cf/actions)
 
-**Pull requests:** rodkisten/userscripts-cf#155 · rodkisten/userscripts-cf#153 · rodkisten/userscripts-cf#138 · rodkisten/userscripts-cf#135
+**Pull requests:** rodkisten/userscripts-cf#158 · rodkisten/userscripts-cf#138
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/46346795350) · [🚀 Release · patch · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/46291478322) · [🧪 US · Validate & Preview · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/46291478243)
+**Recent workflows:** [🚀 Release · patch · main · success](https://github.com/rodkisten/userscripts-cf/actions/runs/46499830763) · [🧪 US · Validate & Preview · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/46499830555) · [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/46448767164)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
