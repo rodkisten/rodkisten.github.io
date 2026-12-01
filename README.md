@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 20 open PRs, 1 healthy, 7 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 22 open PRs, 1 healthy, 7 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -12,15 +12,15 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/orb#38 · rodkisten/orb#13 · rodkisten/orb#6 · rodkisten/orb#5
 
-**Recent workflows:** [🪐 ORB · CI · fix: soundgasm audio · failure](https://github.com/rodkisten/orb/actions/runs/46491575581) · [🪐 ORB · Maintenance · failure](https://github.com/rodkisten/orb/actions/runs/46491575572) · [🪐 ORB · Production · Auto · fix(vps): resolve deployment symlinks and Debian system tools \[deploy\] · failure](https://github.com/rodkisten/orb/actions/runs/46479030809)
+**Recent workflows:** [🪐 ORB · Production · Auto · docs(runner): document atomic activation and recovery limits \[deploy\] · failure](https://github.com/rodkisten/orb/actions/runs/46612967711) · [🪐 ORB · CI · docs(runner): document atomic activation and recovery limits \[deploy\] · success](https://github.com/rodkisten/orb/actions/runs/46612846689) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/46612846562)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
 [Repository](https://github.com/rodkisten/jardim) · [All PRs](https://github.com/rodkisten/jardim/pulls) · [Issues](https://github.com/rodkisten/jardim/issues) · [Actions](https://github.com/rodkisten/jardim/actions)
 
-**Pull requests:** rodkisten/jardim#36 · rodkisten/jardim#24
+**Pull requests:** rodkisten/jardim#37 · rodkisten/jardim#36 · rodkisten/jardim#24
 
-**Recent workflows:** [🌱 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/46388988608) · [🚀 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/46388988584)
+**Recent workflows:** [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/46613162600) · [🌱 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/46613162482) · [🌻 JA · 🎨 Prettier · Format Jardim · success](https://github.com/rodkisten/jardim/actions/runs/46518854661)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -36,7 +36,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#158 · rodkisten/userscripts-cf#138
 
-**Recent workflows:** [🚀 Release · patch · main · success](https://github.com/rodkisten/userscripts-cf/actions/runs/46499830763) · [🧪 US · Validate & Preview · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/46499830555) · [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/46448767164)
+**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/46593285488) · [🚀 Release · patch · main · success](https://github.com/rodkisten/userscripts-cf/actions/runs/46499830763) · [🧪 US · Validate & Preview · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/46499830555)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
@@ -58,7 +58,9 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/rodtui) · [All PRs](https://github.com/rodkisten/rodtui/pulls) · [Issues](https://github.com/rodkisten/rodtui/issues) · [Actions](https://github.com/rodkisten/rodtui/actions)
 
-**Recent workflows:** [🦀 CI: main · Merge pull request #3 from rodkisten/feat/native-data-baseline Native data and declarative layout engine · failure](https://github.com/rodkisten/rodtui/actions/runs/46325904864) · [🦀 CI: PR #3 · Native data and declarative layout engine · failure](https://github.com/rodkisten/rodtui/actions/runs/46297626359) · [🦀 Release: Manual · main · failure](https://github.com/rodkisten/rodtui/actions/runs/45603469268)
+**Pull requests:** rodkisten/rodtui#4
+
+**Recent workflows:** [🦀 CI: PR #4 · Feat/declarative tui framework · failure](https://github.com/rodkisten/rodtui/actions/runs/46540819726) · [🦀 CI: main · Merge pull request #3 from rodkisten/feat/native-data-baseline Native data and declarative layout engine · failure](https://github.com/rodkisten/rodtui/actions/runs/46325904864) · [🦀 CI: PR #3 · Native data and declarative layout engine · failure](https://github.com/rodkisten/rodtui/actions/runs/46297626359)
 
 <a href="https://github.com/rodkisten/eita"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/eita-dark.svg"><img alt="Eita project status" src="assets/projects/eita-light.svg" width="800"></picture></a>
 
@@ -74,7 +76,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/github#17 · rodkisten/github#11
 
-**Recent workflows:** [🪄 Action style · failure](https://github.com/rodkisten/github/actions/runs/46305831644) · [🚀 \[main\] · Merge pull request #20 from rodkisten/fix/retain-module-eexist Fix immutable module retention EEXIST · success](https://github.com/rodkisten/github/actions/runs/46266592334) · [🧪 Validate TypeScript Actions · success](https://github.com/rodkisten/github/actions/runs/46266592333)
+**Recent workflows:** [🔐 Dependency audit · success](https://github.com/rodkisten/github/actions/runs/46529400662) · [🪄 Action style · failure](https://github.com/rodkisten/github/actions/runs/46305831644) · [🚀 \[main\] · Merge pull request #20 from rodkisten/fix/retain-module-eexist Fix immutable module retention EEXIST · success](https://github.com/rodkisten/github/actions/runs/46266592334)
 
 <a href="https://github.com/rodkisten/ejc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ejc-dark.svg"><img alt="EJC project status" src="assets/projects/ejc-light.svg" width="800"></picture></a>
 
