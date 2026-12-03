@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 22 open PRs, 2 healthy, 6 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 22 open PRs, 0 healthy, 7 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -10,17 +10,17 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/orb) · [All PRs](https://github.com/rodkisten/orb/pulls) · [Issues](https://github.com/rodkisten/orb/issues) · [Actions](https://github.com/rodkisten/orb/actions)
 
-**Pull requests:** rodkisten/orb#38 · rodkisten/orb#13 · rodkisten/orb#6 · rodkisten/orb#5
+**Pull requests:** rodkisten/orb#6 · rodkisten/orb#5
 
-**Recent workflows:** [🪐 ORB · Production · Auto · feat(runner): ship CI-owned base image publication \[deploy\] Co-authored-by: ploocky\[bot\ · in\_progress](https://github.com/rodkisten/orb/actions/runs/46845785629) · [🪐 ORB · CI · feat(runner): ship CI-owned base image publication \[deploy\] Co-authored-by: ploocky\[bot\] \<357384192+p · success](https://github.com/rodkisten/orb/actions/runs/46845657780) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/46845657772)
+**Recent workflows:** [🪐 ORB · Production · Auto · feat(browser): private stdio transport (#50) \* feat(browser): bounded private NDJSON stdio · failure](https://github.com/rodkisten/orb/actions/runs/46990856203) · [🪐 ORB · PR preview · failure](https://github.com/rodkisten/orb/actions/runs/46990721331) · [🪐 ORB · CI · feat(browser): private stdio transport (#50) \* feat(browser): bounded private NDJSON stdio transport \[de · success](https://github.com/rodkisten/orb/actions/runs/46990720468)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
 [Repository](https://github.com/rodkisten/jardim) · [All PRs](https://github.com/rodkisten/jardim/pulls) · [Issues](https://github.com/rodkisten/jardim/issues) · [Actions](https://github.com/rodkisten/jardim/actions)
 
-**Pull requests:** rodkisten/jardim#37 · rodkisten/jardim#36 · rodkisten/jardim#24
+**Pull requests:** rodkisten/jardim#48 · rodkisten/jardim#47 · rodkisten/jardim#44
 
-**Recent workflows:** [🌱 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/46845624998) · [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/46845624982)
+**Recent workflows:** [🚀 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/47010215988) · [🌱 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/47010215986) · [🌻 Jardim · PR preview · success](https://github.com/rodkisten/jardim/actions/runs/46990991426)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -28,23 +28,21 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/photointel#264 · rodkisten/photointel#263 · rodkisten/photointel#257
 
-**Recent workflows:** [🧪 CI · main · push · failure](https://github.com/rodverse/rodverse/actions/runs/46148908693) · [🌐 Cloudflare · Push · main · failure](https://github.com/rodverse/rodverse/actions/runs/46148720274) · [📦 Lockfiles · PR #263 · success](https://github.com/rodverse/rodverse/actions/runs/46148230415)
+**Recent workflows:** [🌐 Cloudflare · Push · main · success](https://github.com/rodverse/rodverse/actions/runs/47089460555) · [🧪 CI · main · push · failure](https://github.com/rodverse/rodverse/actions/runs/47089460504) · [📦 Lockfiles · PR #263 · success](https://github.com/rodverse/rodverse/actions/runs/46148230415)
 
 <a href="https://github.com/rodkisten/userscripts-cf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/userscripts-cf-dark.svg"><img alt="Userscripts project status" src="assets/projects/userscripts-cf-light.svg" width="800"></picture></a>
 
 [Repository](https://github.com/rodkisten/userscripts-cf) · [All PRs](https://github.com/rodkisten/userscripts-cf/pulls) · [Issues](https://github.com/rodkisten/userscripts-cf/issues) · [Actions](https://github.com/rodkisten/userscripts-cf/actions)
 
-**Pull requests:** rodkisten/userscripts-cf#160 · rodkisten/userscripts-cf#138
-
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/46809332843) · [🧪 US · Validate & Preview · 160 · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/46792510480) · [Import aliases · pr-diff · success](https://github.com/rodkisten/userscripts-cf/actions/runs/46792510419)
+**Pull requests:** rodkisten/userscripts-cf#168 · rodkisten/userscripts-cf#167 · rodkisten/userscripts-cf#166 · rodkisten/userscripts-cf#162
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
 [Live app](https://shell.migos.club/) · [Repository](https://github.com/rodkisten/shell) · [All PRs](https://github.com/rodkisten/shell/pulls) · [Issues](https://github.com/rodkisten/shell/issues) · [Actions](https://github.com/rodkisten/shell/actions)
 
-**Pull requests:** rodkisten/shell#29 · rodkisten/shell#23 · rodkisten/shell#22
+**Pull requests:** rodkisten/shell#30 · rodkisten/shell#23 · rodkisten/shell#22
 
-**Recent workflows:** [🐚 SH · Cloudflare PR Preview · success](https://github.com/rodkisten/shell/actions/runs/46099607716) · [🔒 Lockfile · PR #29 · success](https://github.com/rodkisten/shell/actions/runs/46098996646) · [ShellConductor CI · main · success](https://github.com/rodkisten/shell/actions/runs/46037294348)
+**Recent workflows:** [ShellConductor CI · main · success](https://github.com/rodkisten/shell/actions/runs/46946632972) · [🚀 Shell deploy · main · push · failure](https://github.com/rodkisten/shell/actions/runs/46946631700) · [🔒 Lockfile · main · success](https://github.com/rodkisten/shell/actions/runs/46946631277)
 
 <a href="https://github.com/rodkisten/ast-explorer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ast-explorer-dark.svg"><img alt="AST Explorer project status" src="assets/projects/ast-explorer-light.svg" width="800"></picture></a>
 
@@ -60,7 +58,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/rodtui#4
 
-**Recent workflows:** [🦀 CI: PR #4 · Feat/declarative tui framework · success](https://github.com/rodkisten/rodtui/actions/runs/46674668227) · [🦀 CI: main · Merge pull request #3 from rodkisten/feat/native-data-baseline Native data and declarative layout engine · failure](https://github.com/rodkisten/rodtui/actions/runs/46325904864) · [🦀 CI: PR #3 · Native data and declarative layout engine · failure](https://github.com/rodkisten/rodtui/actions/runs/46297626359)
+**Recent workflows:** [🦀 CI: main · feat(layout): support table constraints and label-free gauges \[deploy\] Co-authored-by: Rodolfo da Costa  · failure](https://github.com/rodkisten/rodtui/actions/runs/47089452480) · [🦀 CI: PR #4 · Feat/declarative tui framework · success](https://github.com/rodkisten/rodtui/actions/runs/46674668227)
 
 <a href="https://github.com/rodkisten/eita"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/eita-dark.svg"><img alt="Eita project status" src="assets/projects/eita-light.svg" width="800"></picture></a>
 
