@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 19 open PRs, 4 healthy, 4 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 17 open PRs, 1 healthy, 6 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -10,9 +10,9 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/orb) · [All PRs](https://github.com/rodkisten/orb/pulls) · [Issues](https://github.com/rodkisten/orb/issues) · [Actions](https://github.com/rodkisten/orb/actions)
 
-**Pull requests:** rodkisten/orb#51 · rodkisten/orb#6 · rodkisten/orb#5
+**Pull requests:** rodkisten/orb#6 · rodkisten/orb#5
 
-**Recent workflows:** [🪐 ORB · Production · Auto · fix(runner): preserve upstream rejection diagnostics \[deploy\] Co-authored-by: Rodolfo da  · success](https://github.com/rodkisten/orb/actions/runs/47235349818) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/47235245425) · [🪐 ORB · CI · fix(runner): preserve upstream rejection diagnostics \[deploy\] Co-authored-by: Rodolfo da Costa Clemente  · success](https://github.com/rodkisten/orb/actions/runs/47235244535)
+**Recent workflows:** [🪐 ORB · Production · Manual (api) · failure](https://github.com/rodkisten/orb/actions/runs/47374334581) · [🪐 ORB · Format with Rod Actions · success](https://github.com/rodkisten/orb/actions/runs/47357967115) · [🧪 Host Agent · Runtime tests · success](https://github.com/rodkisten/orb/actions/runs/47357888027)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
@@ -28,23 +28,21 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/photointel#264 · rodkisten/photointel#263 · rodkisten/photointel#257
 
-**Recent workflows:** [🧪 CI · main · push · failure](https://github.com/rodverse/rodverse/actions/runs/47155325288) · [🌐 Cloudflare · Push · main · success](https://github.com/rodverse/rodverse/actions/runs/47155325128) · [📦 Lockfiles · PR #263 · success](https://github.com/rodverse/rodverse/actions/runs/46148230415)
+**Recent workflows:** [🧪 CI · main · push · failure](https://github.com/rodverse/rodverse/actions/runs/47320674023) · [🌐 Cloudflare · Push · main · failure](https://github.com/rodverse/rodverse/actions/runs/47320674005) · [📦 Lockfiles · PR #263 · success](https://github.com/rodverse/rodverse/actions/runs/46148230415)
 
 <a href="https://github.com/rodkisten/userscripts-cf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/userscripts-cf-dark.svg"><img alt="Userscripts project status" src="assets/projects/userscripts-cf-light.svg" width="800"></picture></a>
 
 [Repository](https://github.com/rodkisten/userscripts-cf) · [All PRs](https://github.com/rodkisten/userscripts-cf/pulls) · [Issues](https://github.com/rodkisten/userscripts-cf/issues) · [Actions](https://github.com/rodkisten/userscripts-cf/actions)
 
-**Pull requests:** rodkisten/userscripts-cf#170 · rodkisten/userscripts-cf#162
+**Pull requests:** rodkisten/userscripts-cf#172
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47277216620) · [🛠️ Maintenance ·  · 170/merge · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47236136669) · [Import aliases · pr-diff · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47236135810)
+**Recent workflows:** [🛠️ Maintenance ·  · 172/merge · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47378449361) · [🧪 US · Validate & Preview · 172 · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/47378448436) · [Studio Verify · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47378029957)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
 [Live app](https://shell.migos.club/) · [Repository](https://github.com/rodkisten/shell) · [All PRs](https://github.com/rodkisten/shell/pulls) · [Issues](https://github.com/rodkisten/shell/issues) · [Actions](https://github.com/rodkisten/shell/actions)
 
 **Pull requests:** rodkisten/shell#30 · rodkisten/shell#23 · rodkisten/shell#22
-
-**Recent workflows:** [ShellConductor CI · main · success](https://github.com/rodkisten/shell/actions/runs/46946632972)
 
 <a href="https://github.com/rodkisten/ast-explorer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ast-explorer-dark.svg"><img alt="AST Explorer project status" src="assets/projects/ast-explorer-light.svg" width="800"></picture></a>
 
