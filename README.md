@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 19 open PRs, 1 healthy, 6 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 17 open PRs, 1 healthy, 6 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -18,9 +18,9 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/jardim) · [All PRs](https://github.com/rodkisten/jardim/pulls) · [Issues](https://github.com/rodkisten/jardim/issues) · [Actions](https://github.com/rodkisten/jardim/actions)
 
-**Pull requests:** rodkisten/jardim#51 · rodkisten/jardim#49 · rodkisten/jardim#44
+**Pull requests:** rodkisten/jardim#52
 
-**Recent workflows:** [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/47211359426) · [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/47211359378) · [🌻 JA · 🎨 Prettier · Format Jardim · success](https://github.com/rodkisten/jardim/actions/runs/47112346008)
+**Recent workflows:** [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/47514568606) · [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/47514568530) · [🌻 JA · 🎨 Prettier · Format Jardim · success](https://github.com/rodkisten/jardim/actions/runs/47112346008)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -28,7 +28,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/photointel#264 · rodkisten/photointel#263 · rodkisten/photointel#257
 
-**Recent workflows:** [🧪 CI · main · push · failure](https://github.com/rodverse/rodverse/actions/runs/47419778693) · [🌐 Cloudflare · Push · main · failure](https://github.com/rodverse/rodverse/actions/runs/47419778490) · [🖥️ SSH · offline-check · success](https://github.com/rodverse/rodverse/actions/runs/47419778488)
+**Recent workflows:** [🌐 Cloudflare · build-and-deploy · manage · manual · success](https://github.com/rodverse/rodverse/actions/runs/47514297775) · [🧪 CI · main · push · failure](https://github.com/rodverse/rodverse/actions/runs/47500809848) · [🖥️ SSH · offline-check · success](https://github.com/rodverse/rodverse/actions/runs/47419778488)
 
 <a href="https://github.com/rodkisten/userscripts-cf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/userscripts-cf-dark.svg"><img alt="Userscripts project status" src="assets/projects/userscripts-cf-light.svg" width="800"></picture></a>
 
@@ -36,7 +36,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#172
 
-**Recent workflows:** [📋 Gemini Scheduled Issue Triage · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/47481900132) · [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47477826709) · [🛠️ Maintenance ·  · 172/merge · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47378449361)
+**Recent workflows:** [📋 Gemini Scheduled Issue Triage · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/47532916939) · [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47529573030) · [🛠️ Maintenance ·  · 172/merge · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47378449361)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
@@ -44,7 +44,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/shell#30 · rodkisten/shell#23 · rodkisten/shell#22
 
-**Recent workflows:** [🐚 SH · Cloudflare PR Preview · success](https://github.com/rodkisten/shell/actions/runs/47419571511) · [🔒 Lockfile · PR #30 · success](https://github.com/rodkisten/shell/actions/runs/47419571425)
+**Recent workflows:** [🔒 Lockfile · PR #30 · success](https://github.com/rodkisten/shell/actions/runs/47515926290) · [🐚 SH · Cloudflare PR Preview · success](https://github.com/rodkisten/shell/actions/runs/47515926283)
 
 <a href="https://github.com/rodkisten/ast-explorer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ast-explorer-dark.svg"><img alt="AST Explorer project status" src="assets/projects/ast-explorer-light.svg" width="800"></picture></a>
 
@@ -60,7 +60,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/rodtui#5 · rodkisten/rodtui#4
 
-**Recent workflows:** [🦀 CI: main · fix(rodlang): allow multiline function arguments \[deploy\] Co-authored-by: Rodolfo da Costa Clemente \<ro · failure](https://github.com/rodkisten/rodtui/actions/runs/47419311297) · [Reactive Arena · success](https://github.com/rodkisten/rodtui/actions/runs/47419310940) · [Function Benchmarks · success](https://github.com/rodkisten/rodtui/actions/runs/47419310691)
+**Recent workflows:** [🦀 CI: main · feat(rodlang): indexed relational joins \[deploy\] Co-authored-by: Rodolfo da Costa Clemente \<rodolfocost · failure](https://github.com/rodkisten/rodtui/actions/runs/47517288214) · [Reactive Arena · success](https://github.com/rodkisten/rodtui/actions/runs/47419310940) · [Function Benchmarks · success](https://github.com/rodkisten/rodtui/actions/runs/47419310691)
 
 <a href="https://github.com/rodkisten/eita"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/eita-dark.svg"><img alt="Eita project status" src="assets/projects/eita-light.svg" width="800"></picture></a>
 
