@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 14 open PRs, 2 healthy, 6 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 14 open PRs, 3 healthy, 5 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -12,7 +12,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/orb#6 · rodkisten/orb#5
 
-**Recent workflows:** [🪐 ORB · Production · Auto · fix(ci): configure scoped registry authentication \[deploy\] Co-authored-by: Rod Costa \<ro · failure](https://github.com/rodkisten/orb/actions/runs/47594275742) · [🪐 ORB · Maintenance · failure](https://github.com/rodkisten/orb/actions/runs/47594208843) · [🪐 ORB · CI · fix(ci): configure scoped registry authentication \[deploy\] Co-authored-by: Rod Costa \<rodolfocostacleme · success](https://github.com/rodkisten/orb/actions/runs/47594207749)
+**Recent workflows:** [🪐 ORB · Production · Auto · fix(web): surface structured runner failure diagnostics \[deploy\] Co-authored-by: Rodolfo  · failure](https://github.com/rodkisten/orb/actions/runs/47653786359) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/47653718835) · [🪐 ORB · CI · fix(web): surface structured runner failure diagnostics \[deploy\] Co-authored-by: Rodolfo da Costa Clemen · success](https://github.com/rodkisten/orb/actions/runs/47653718543)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
@@ -36,7 +36,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#172
 
-**Recent workflows:** [📋 Gemini Scheduled Issue Triage · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/47604140843) · [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47602023881) · [🛠️ Maintenance ·  · 172/merge · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47378449361)
+**Recent workflows:** [📋 Gemini Scheduled Issue Triage · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/47650973455) · [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47645547404) · [🛠️ Maintenance ·  · 172/merge · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47378449361)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
@@ -58,7 +58,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/rodtui) · [All PRs](https://github.com/rodkisten/rodtui/pulls) · [Issues](https://github.com/rodkisten/rodtui/issues) · [Actions](https://github.com/rodkisten/rodtui/actions)
 
-**Recent workflows:** [🦀 CI: main · Merge pull request #5 from rodkisten/feat/docs-playground feat: Rod documentation and browser playground · failure](https://github.com/rodkisten/rodtui/actions/runs/47581860038) · [Function Benchmarks · success](https://github.com/rodkisten/rodtui/actions/runs/47581859207) · [Reactive Arena · success](https://github.com/rodkisten/rodtui/actions/runs/47581859175)
+**Recent workflows:** [🦀 CI: main · fix(docs): migrate Cloudflare configuration to v2 \[deploy\] Co-authored-by: Rodolfo da Costa Clemente \<r · success](https://github.com/rodkisten/rodtui/actions/runs/47650527983) · [Rod documentation · success](https://github.com/rodkisten/rodtui/actions/runs/47649666589) · [Function Benchmarks · success](https://github.com/rodkisten/rodtui/actions/runs/47581859207)
 
 <a href="https://github.com/rodkisten/eita"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/eita-dark.svg"><img alt="Eita project status" src="assets/projects/eita-light.svg" width="800"></picture></a>
 
