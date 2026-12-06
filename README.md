@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 14 open PRs, 3 healthy, 5 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 13 open PRs, 3 healthy, 5 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -10,9 +10,9 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/orb) · [All PRs](https://github.com/rodkisten/orb/pulls) · [Issues](https://github.com/rodkisten/orb/issues) · [Actions](https://github.com/rodkisten/orb/actions)
 
-**Pull requests:** rodkisten/orb#6 · rodkisten/orb#5
+**Pull requests:** rodkisten/orb#6
 
-**Recent workflows:** [🪐 ORB · Production · Auto · fix(web): surface structured runner failure diagnostics \[deploy\] Co-authored-by: Rodolfo  · failure](https://github.com/rodkisten/orb/actions/runs/47653786359) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/47653718835) · [🪐 ORB · CI · fix(web): surface structured runner failure diagnostics \[deploy\] Co-authored-by: Rodolfo da Costa Clemen · success](https://github.com/rodkisten/orb/actions/runs/47653718543)
+**Recent workflows:** [🪐 ORB · Production · Manual (all) · failure](https://github.com/rodkisten/orb/actions/runs/47702089009) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/47695797959) · [🪐 ORB · CI · Merge pull request #5 from rodkisten/feat/studio-ux-session feat(runtime): share Code Studio and authorize · failure](https://github.com/rodkisten/orb/actions/runs/47695797504)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
@@ -20,7 +20,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/jardim#53
 
-**Recent workflows:** [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/47584736188) · [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/47584736069)
+**Recent workflows:** [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/47693801114) · [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/47693800926) · [📦 Girassol · Overview · success](https://github.com/rodkisten/jardim/actions/runs/47687997559)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -36,7 +36,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#172
 
-**Recent workflows:** [📋 Gemini Scheduled Issue Triage · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/47650973455) · [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47645547404) · [🛠️ Maintenance ·  · 172/merge · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47378449361)
+**Recent workflows:** [📋 Gemini Scheduled Issue Triage · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/47701023646) · [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47697479692) · [🚀 Release · patch · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/47694606109)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
@@ -44,7 +44,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/shell#23 · rodkisten/shell#22
 
-**Recent workflows:** [ShellConductor CI · main · success](https://github.com/rodkisten/shell/actions/runs/47569342154) · [🚀 Shell deploy · main · push · success](https://github.com/rodkisten/shell/actions/runs/47569341567) · [🔒 Lockfile · main · success](https://github.com/rodkisten/shell/actions/runs/47565636307)
+**Recent workflows:** [ShellConductor CI · main · failure](https://github.com/rodkisten/shell/actions/runs/47692814148) · [🚀 Shell deploy · main · push · failure](https://github.com/rodkisten/shell/actions/runs/47692813731) · [🔒 Lockfile · main · failure](https://github.com/rodkisten/shell/actions/runs/47692813693)
 
 <a href="https://github.com/rodkisten/ast-explorer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ast-explorer-dark.svg"><img alt="AST Explorer project status" src="assets/projects/ast-explorer-light.svg" width="800"></picture></a>
 
@@ -74,7 +74,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/github#11
 
-**Recent workflows:** [🚀 \[main\] · fix(actions): authenticate packages and isolate test runners \[deploy\] Co-authored-by: Rod Costa \<rodolf · failure](https://github.com/rodkisten/github/actions/runs/47594490080) · [🔐 Dependency audit · success](https://github.com/rodkisten/github/actions/runs/47594490030) · [🧪 Validate TypeScript Actions · failure](https://github.com/rodkisten/github/actions/runs/47594490000)
+**Recent workflows:** [🧬 Publish Code Standards · success](https://github.com/rodkisten/github/actions/runs/47693313232) · [🧬 Code Standards · success](https://github.com/rodkisten/github/actions/runs/47693313220) · [🧪 Validate TypeScript Actions · success](https://github.com/rodkisten/github/actions/runs/47693313199)
 
 <a href="https://github.com/rodkisten/ejc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ejc-dark.svg"><img alt="EJC project status" src="assets/projects/ejc-light.svg" width="800"></picture></a>
 
