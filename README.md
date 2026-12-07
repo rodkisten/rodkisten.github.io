@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 13 open PRs, 3 healthy, 5 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 14 open PRs, 1 healthy, 5 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -12,15 +12,15 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/orb#6
 
-**Recent workflows:** [🪐 ORB · Production · Manual (all) · failure](https://github.com/rodkisten/orb/actions/runs/47702089009) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/47695797959) · [🪐 ORB · CI · Merge pull request #5 from rodkisten/feat/studio-ux-session feat(runtime): share Code Studio and authorize · failure](https://github.com/rodkisten/orb/actions/runs/47695797504)
+**Recent workflows:** [🪐 ORB · Maintenance · in\_progress](https://github.com/rodkisten/orb/actions/runs/47850362754) · [🪐 ORB · CI · feat(cli): display test timing distribution \[deploy\] · in\_progress](https://github.com/rodkisten/orb/actions/runs/47850362154) · [🎞️ Media · Checks · failure](https://github.com/rodkisten/orb/actions/runs/47850101034)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
 [Repository](https://github.com/rodkisten/jardim) · [All PRs](https://github.com/rodkisten/jardim/pulls) · [Issues](https://github.com/rodkisten/jardim/issues) · [Actions](https://github.com/rodkisten/jardim/actions)
 
-**Pull requests:** rodkisten/jardim#53
+**Pull requests:** rodkisten/jardim#55 · rodkisten/jardim#53
 
-**Recent workflows:** [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/47693801114) · [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/47693800926) · [📦 Girassol · Overview · success](https://github.com/rodkisten/jardim/actions/runs/47687997559)
+**Recent workflows:** [🌻 Jardim · PR preview · failure](https://github.com/rodkisten/jardim/actions/runs/47850181561) · [🌱 Jardim · 55/merge · pull\_request · failure](https://github.com/rodkisten/jardim/actions/runs/47850181383) · [🌱 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/47845084611)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -36,7 +36,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#172
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47736016800) · [📋 Gemini Scheduled Issue Triage · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/47734799096) · [🚀 Release · patch · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/47694606109)
+**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47827553962) · [📋 Gemini Scheduled Issue Triage · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/47819083572) · [AST Diagnostics · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/47818063110)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
@@ -44,7 +44,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/shell#23 · rodkisten/shell#22
 
-**Recent workflows:** [ShellConductor CI · main · failure](https://github.com/rodkisten/shell/actions/runs/47692814148) · [🚀 Shell deploy · main · push · failure](https://github.com/rodkisten/shell/actions/runs/47692813731) · [🔒 Lockfile · main · failure](https://github.com/rodkisten/shell/actions/runs/47692813693)
+**Recent workflows:** [ShellConductor CI · main · success](https://github.com/rodkisten/shell/actions/runs/47814125514) · [🚀 Shell deploy · main · push · failure](https://github.com/rodkisten/shell/actions/runs/47814124647) · [🔒 Lockfile · main · failure](https://github.com/rodkisten/shell/actions/runs/47692813693)
 
 <a href="https://github.com/rodkisten/ast-explorer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ast-explorer-dark.svg"><img alt="AST Explorer project status" src="assets/projects/ast-explorer-light.svg" width="800"></picture></a>
 
@@ -58,7 +58,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/rodtui) · [All PRs](https://github.com/rodkisten/rodtui/pulls) · [Issues](https://github.com/rodkisten/rodtui/issues) · [Actions](https://github.com/rodkisten/rodtui/actions)
 
-**Recent workflows:** [🦀 CI: main · fix(docs): migrate Cloudflare configuration to v2 \[deploy\] Co-authored-by: Rodolfo da Costa Clemente \<r · success](https://github.com/rodkisten/rodtui/actions/runs/47650527983) · [Rod documentation · success](https://github.com/rodkisten/rodtui/actions/runs/47649666589) · [Function Benchmarks · success](https://github.com/rodkisten/rodtui/actions/runs/47581859207)
+**Recent workflows:** [🦀 CI: main · feat(sdk): render measured test timing breakdown \[deploy\] · in\_progress](https://github.com/rodkisten/rodtui/actions/runs/47850339494) · [Rod documentation · success](https://github.com/rodkisten/rodtui/actions/runs/47649666589) · [Function Benchmarks · success](https://github.com/rodkisten/rodtui/actions/runs/47581859207)
 
 <a href="https://github.com/rodkisten/eita"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/eita-dark.svg"><img alt="Eita project status" src="assets/projects/eita-light.svg" width="800"></picture></a>
 
@@ -74,7 +74,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/github#11
 
-**Recent workflows:** [🧬 Publish Code Standards · success](https://github.com/rodkisten/github/actions/runs/47693313232) · [🧬 Code Standards · success](https://github.com/rodkisten/github/actions/runs/47693313220) · [🧪 Validate TypeScript Actions · success](https://github.com/rodkisten/github/actions/runs/47693313199)
+**Recent workflows:** [🧬 Code Standards · success](https://github.com/rodkisten/github/actions/runs/47817510190) · [🚀 \[main\] · Execução manual por @rodkisten · success](https://github.com/rodkisten/github/actions/runs/47817510078) · [🧪 Validate TypeScript Actions · success](https://github.com/rodkisten/github/actions/runs/47817510021)
 
 <a href="https://github.com/rodkisten/ejc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ejc-dark.svg"><img alt="EJC project status" src="assets/projects/ejc-light.svg" width="800"></picture></a>
 
