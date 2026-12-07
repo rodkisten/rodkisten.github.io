@@ -36,7 +36,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#172
 
-**Recent workflows:** [📋 Gemini Scheduled Issue Triage · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/47701023646) · [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47697479692) · [🚀 Release · patch · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/47694606109)
+**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/47736016800) · [📋 Gemini Scheduled Issue Triage · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/47734799096) · [🚀 Release · patch · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/47694606109)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
