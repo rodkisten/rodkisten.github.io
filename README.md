@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 14 open PRs, 2 healthy, 6 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 15 open PRs, 2 healthy, 6 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -12,7 +12,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/orb#53 · rodkisten/orb#6
 
-**Recent workflows:** [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/48093725465) · [🪐 ORB · CI · fix(host): restore SSE loop and route scope after formatting \[deploy:host\] · failure](https://github.com/rodkisten/orb/actions/runs/48093724910) · [🧪 Host Agent · Runtime tests · success](https://github.com/rodkisten/orb/actions/runs/48093724817)
+**Recent workflows:** [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/48208932929) · [🪐 ORB · Runner Supervisor Tests · success](https://github.com/rodkisten/orb/actions/runs/48208932563) · [🪐 ORB · CI · test(runner): enforce dependency cache identity invariants · failure](https://github.com/rodkisten/orb/actions/runs/48208932536)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
@@ -20,7 +20,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/jardim#53
 
-**Recent workflows:** [🌱 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/48079427245) · [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/48079427102) · [🌻 JA · Rod Universal Format · startup\_failure](https://github.com/rodkisten/jardim/actions/runs/47930159621)
+**Recent workflows:** [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/48178638283) · [🌱 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/48178638266) · [🌻 JA · Rod Universal Format · startup\_failure](https://github.com/rodkisten/jardim/actions/runs/47930159621)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -28,13 +28,15 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/photointel#265 · rodkisten/photointel#264 · rodkisten/photointel#263 · rodkisten/photointel#257
 
-**Recent workflows:** [🔮 RV · 🤖 Dependency PR · Manual tests · startup\_failure](https://github.com/rodverse/rodverse/actions/runs/48076576526) · [🌐 Cloudflare · build-and-deploy · manage · manual · success](https://github.com/rodverse/rodverse/actions/runs/47514297775) · [🧪 CI · main · push · failure](https://github.com/rodverse/rodverse/actions/runs/47500809848)
+**Recent workflows:** [🔮 RV · 🤖 Dependency PR · Manual tests · startup\_failure](https://github.com/rodverse/rodverse/actions/runs/48173698603) · [🌐 Cloudflare · build-and-deploy · manage · manual · success](https://github.com/rodverse/rodverse/actions/runs/47514297775) · [🧪 CI · main · push · failure](https://github.com/rodverse/rodverse/actions/runs/47500809848)
 
 <a href="https://github.com/rodkisten/userscripts-cf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/userscripts-cf-dark.svg"><img alt="Userscripts project status" src="assets/projects/userscripts-cf-light.svg" width="800"></picture></a>
 
 [Repository](https://github.com/rodkisten/userscripts-cf) · [All PRs](https://github.com/rodkisten/userscripts-cf/pulls) · [Issues](https://github.com/rodkisten/userscripts-cf/issues) · [Actions](https://github.com/rodkisten/userscripts-cf/actions)
 
-**Recent workflows:** [🚀 US · Deploy · Automatic · main · success](https://github.com/rodkisten/userscripts-cf/actions/runs/48106579246) · [🧪 US · Validate & Preview · main · success](https://github.com/rodkisten/userscripts-cf/actions/runs/48106579073) · [RodVendor · success](https://github.com/rodkisten/userscripts-cf/actions/runs/48098727785)
+**Pull requests:** rodkisten/userscripts-cf#175
+
+**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/48198411718) · [🚀 US · Deploy · Automatic · main · success](https://github.com/rodkisten/userscripts-cf/actions/runs/48164462143) · [🧪 US · Validate & Preview · main · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/48164461941)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
@@ -72,7 +74,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/github#21
 
-**Recent workflows:** [🚀 \[main\] · Execução manual por @rodkisten · success](https://github.com/rodkisten/github/actions/runs/48100833421) · [🧪 Validate TypeScript Actions · success](https://github.com/rodkisten/github/actions/runs/48100833320) · [🔒 Lockfile · PR #21 · success](https://github.com/rodkisten/github/actions/runs/48076702083)
+**Recent workflows:** [🧪 Validate TypeScript Actions · success](https://github.com/rodkisten/github/actions/runs/48149689915) · [🚀 \[main\] · Execução manual por @rodkisten · success](https://github.com/rodkisten/github/actions/runs/48149689793) · [🏭 Sync Formatter Bundles · success](https://github.com/rodkisten/github/actions/runs/48148979145)
 
 <a href="https://github.com/rodkisten/ejc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ejc-dark.svg"><img alt="EJC project status" src="assets/projects/ejc-light.svg" width="800"></picture></a>
 
