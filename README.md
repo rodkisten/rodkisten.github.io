@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 14 open PRs, 3 healthy, 5 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 16 open PRs, 3 healthy, 5 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -18,9 +18,9 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/jardim) · [All PRs](https://github.com/rodkisten/jardim/pulls) · [Issues](https://github.com/rodkisten/jardim/issues) · [Actions](https://github.com/rodkisten/jardim/actions)
 
-**Pull requests:** rodkisten/jardim#59
+**Pull requests:** rodkisten/jardim#61 · rodkisten/jardim#60 · rodkisten/jardim#59
 
-**Recent workflows:** [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/48300596670) · [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/48300596413) · [🌻 JA · Rod Universal Format · startup\_failure](https://github.com/rodkisten/jardim/actions/runs/47930159621)
+**Recent workflows:** [🚀 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/48453119575) · [🌱 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/48453119560) · [🌱 Jardim · 60/merge · pull\_request · success](https://github.com/rodkisten/jardim/actions/runs/48448048176)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -34,7 +34,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/userscripts-cf) · [All PRs](https://github.com/rodkisten/userscripts-cf/pulls) · [Issues](https://github.com/rodkisten/userscripts-cf/issues) · [Actions](https://github.com/rodkisten/userscripts-cf/actions)
 
-**Recent workflows:** [🧪 US · Validate & Preview · main · success](https://github.com/rodkisten/userscripts-cf/actions/runs/48333283557) · [🚀 US · Deploy · Automatic · main · success](https://github.com/rodkisten/userscripts-cf/actions/runs/48333283101) · [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/48304433064)
+**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/48469434331) · [🧪 US · Validate & Preview · main · success](https://github.com/rodkisten/userscripts-cf/actions/runs/48455413968) · [🚀 US · Deploy · Automatic · main · success](https://github.com/rodkisten/userscripts-cf/actions/runs/48455413833)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
