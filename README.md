@@ -20,7 +20,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/jardim#67
 
-**Recent workflows:** [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/48948049615) · [🌱 Jardim · main · push · in\_progress](https://github.com/rodkisten/jardim/actions/runs/48948049601) · [Scriptorium audit · success](https://github.com/rodkisten/jardim/actions/runs/48947617057)
+**Recent workflows:** [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/49034877204) · [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/49034877156) · [Scriptorium audit · success](https://github.com/rodkisten/jardim/actions/runs/48958163686)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -34,7 +34,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/userscripts-cf) · [All PRs](https://github.com/rodkisten/userscripts-cf/pulls) · [Issues](https://github.com/rodkisten/userscripts-cf/issues) · [Actions](https://github.com/rodkisten/userscripts-cf/actions)
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/48924398081) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/48900448590) · [🧪 X3 · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/48887698029)
+**Recent workflows:** [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49036772977) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49034563283) · [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49016859407)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
