@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 14 open PRs, 4 healthy, 3 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 13 open PRs, 4 healthy, 4 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -10,9 +10,9 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/orb) · [All PRs](https://github.com/rodkisten/orb/pulls) · [Issues](https://github.com/rodkisten/orb/issues) · [Actions](https://github.com/rodkisten/orb/actions)
 
-**Pull requests:** rodkisten/orb#57 · rodkisten/orb#53
+**Pull requests:** rodkisten/orb#53
 
-**Recent workflows:** [🪐 ORB · CI · feat: 🪐 Orb Plugin Platform — language-agnostic CLI extensions · success](https://github.com/rodkisten/orb/actions/runs/48869627380) · [🪐 ORB · PR preview · success](https://github.com/rodkisten/orb/actions/runs/48869627222) · [🪐 ORB · Runner Supervisor Tests · success](https://github.com/rodkisten/orb/actions/runs/48866077882)
+**Recent workflows:** [🪐 ORB · Production · Auto · fix(prisma): allow observed timeline and viewer context reads \[deploy\] · success](https://github.com/rodkisten/orb/actions/runs/49103746197) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/49103659190) · [🪐 ORB · CI · fix(prisma): allow observed timeline and viewer context reads \[deploy\] · success](https://github.com/rodkisten/orb/actions/runs/49103658694)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
@@ -20,7 +20,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/jardim#67
 
-**Recent workflows:** [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/49034877204) · [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/49034877156) · [Scriptorium audit · success](https://github.com/rodkisten/jardim/actions/runs/48958163686)
+**Recent workflows:** [🚀 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/49102574908) · [🌱 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/49102574878) · [Scriptorium audit · success](https://github.com/rodkisten/jardim/actions/runs/48958163686)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -34,7 +34,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/userscripts-cf) · [All PRs](https://github.com/rodkisten/userscripts-cf/pulls) · [Issues](https://github.com/rodkisten/userscripts-cf/issues) · [Actions](https://github.com/rodkisten/userscripts-cf/actions)
 
-**Recent workflows:** [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49036772977) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49034563283) · [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49016859407)
+**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49087633220) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49047250126) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49034563283)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
