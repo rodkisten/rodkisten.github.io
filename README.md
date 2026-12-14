@@ -10,9 +10,9 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/orb) · [All PRs](https://github.com/rodkisten/orb/pulls) · [Issues](https://github.com/rodkisten/orb/issues) · [Actions](https://github.com/rodkisten/orb/actions)
 
-**Pull requests:** rodkisten/orb#53
+**Pull requests:** rodkisten/orb#60
 
-**Recent workflows:** [🪐 ORB · Production · Auto · fix(prisma): allow observed timeline and viewer context reads \[deploy\] · success](https://github.com/rodkisten/orb/actions/runs/49103746197) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/49103659190) · [🪐 ORB · CI · fix(prisma): allow observed timeline and viewer context reads \[deploy\] · success](https://github.com/rodkisten/orb/actions/runs/49103658694)
+**Recent workflows:** [🪐 ORB · Production · Auto · fix(runner): scope oxfmt checks to changed files \[deploy\] · success](https://github.com/rodkisten/orb/actions/runs/49189559932) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/49189445928) · [🪐 ORB · Runner Supervisor Tests · success](https://github.com/rodkisten/orb/actions/runs/49189445628)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
@@ -20,7 +20,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/jardim#67
 
-**Recent workflows:** [🚀 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/49102574908) · [🌱 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/49102574878) · [Scriptorium audit · success](https://github.com/rodkisten/jardim/actions/runs/48958163686)
+**Recent workflows:** [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/49170814849) · [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/49170814821)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -34,7 +34,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/userscripts-cf) · [All PRs](https://github.com/rodkisten/userscripts-cf/pulls) · [Issues](https://github.com/rodkisten/userscripts-cf/issues) · [Actions](https://github.com/rodkisten/userscripts-cf/actions)
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49087633220) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49047250126) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49034563283)
+**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49187531690) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49169273775) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49047250126)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
@@ -72,7 +72,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/github#21
 
-**Recent workflows:** [🧪 Validate TypeScript Actions · success](https://github.com/rodkisten/github/actions/runs/48149689915) · [🚀 \[main\] · Execução manual por @rodkisten · success](https://github.com/rodkisten/github/actions/runs/48149689793) · [🏭 Sync Formatter Bundles · success](https://github.com/rodkisten/github/actions/runs/48148979145)
+**Recent workflows:** [🚀 \[main\] · Execução manual por @rodkisten · success](https://github.com/rodkisten/github/actions/runs/49195070886) · [🧪 Validate TypeScript Actions · success](https://github.com/rodkisten/github/actions/runs/49195070813) · [🏭 Sync Formatter Bundles · failure](https://github.com/rodkisten/github/actions/runs/49195070798)
 
 <a href="https://github.com/rodkisten/ejc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ejc-dark.svg"><img alt="EJC project status" src="assets/projects/ejc-light.svg" width="800"></picture></a>
 
