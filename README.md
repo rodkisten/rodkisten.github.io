@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 13 open PRs, 4 healthy, 4 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 14 open PRs, 4 healthy, 4 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -12,15 +12,15 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/orb#60
 
-**Recent workflows:** [🪐 ORB · Production · Auto · fix(runner): scope oxfmt checks to changed files \[deploy\] · success](https://github.com/rodkisten/orb/actions/runs/49189559932) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/49189445928) · [🪐 ORB · Runner Supervisor Tests · success](https://github.com/rodkisten/orb/actions/runs/49189445628)
+**Recent workflows:** [🪐 ORB · Production · Auto · fix(prisma): recover stale capture socket after reboot \[deploy\] · success](https://github.com/rodkisten/orb/actions/runs/49361640700) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/49361442674) · [🧪 Browser · Prisma · success](https://github.com/rodkisten/orb/actions/runs/49361441729)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
 [Repository](https://github.com/rodkisten/jardim) · [All PRs](https://github.com/rodkisten/jardim/pulls) · [Issues](https://github.com/rodkisten/jardim/issues) · [Actions](https://github.com/rodkisten/jardim/actions)
 
-**Pull requests:** rodkisten/jardim#67
+**Pull requests:** rodkisten/jardim#98 · rodkisten/jardim#67
 
-**Recent workflows:** [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/49170814849) · [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/49170814821)
+**Recent workflows:** [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/49302944705) · [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/49302944475) · [🌱 Jardim · 98/merge · pull\_request · success](https://github.com/rodkisten/jardim/actions/runs/49288119038)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -34,7 +34,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/userscripts-cf) · [All PRs](https://github.com/rodkisten/userscripts-cf/pulls) · [Issues](https://github.com/rodkisten/userscripts-cf/issues) · [Actions](https://github.com/rodkisten/userscripts-cf/actions)
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49187531690) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49169273775) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49047250126)
+**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49323552135) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49288544317) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49169273775)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
