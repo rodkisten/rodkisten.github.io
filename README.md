@@ -12,7 +12,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/orb#60
 
-**Recent workflows:** [🪐 ORB · Production · Auto · feat(worktrees): enforce snapshot-bound validation \[deploy\] · failure](https://github.com/rodkisten/orb/actions/runs/49830610597) · [🪐 ORB · Maintenance · failure](https://github.com/rodkisten/orb/actions/runs/49830369794) · [🧪 Host Agent · Runtime tests · success](https://github.com/rodkisten/orb/actions/runs/49830369636)
+**Recent workflows:** [🪐 ORB · Production · Auto · fix(runner): reuse scoped pnpm caches and nested registry configuration \[deploy\] · success](https://github.com/rodkisten/orb/actions/runs/49911634669) · [🪐 ORB · Maintenance · failure](https://github.com/rodkisten/orb/actions/runs/49911450139) · [🪐 ORB · Runner Supervisor Tests · success](https://github.com/rodkisten/orb/actions/runs/49911449356)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
@@ -36,7 +36,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#178
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49865192016) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49858715195) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49561971463)
+**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49936840061) · [🧪 US · Validate & Preview · PR #178 · failure](https://github.com/rodkisten/userscripts-cf/actions/runs/49913796970) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/49913786857)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
