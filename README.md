@@ -34,7 +34,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#178
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50176367597) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50176240674) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50071542372)
+**Recent workflows:** [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50213692534) · [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50207728910) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50071542372)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
