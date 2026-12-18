@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 15 open PRs, 1 healthy, 6 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 16 open PRs, 1 healthy, 6 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -18,7 +18,9 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/jardim) · [All PRs](https://github.com/rodkisten/jardim/pulls) · [Issues](https://github.com/rodkisten/jardim/issues) · [Actions](https://github.com/rodkisten/jardim/actions)
 
-**Pull requests:** rodkisten/jardim#103 · rodkisten/jardim#67
+**Pull requests:** rodkisten/jardim#106 · rodkisten/jardim#103 · rodkisten/jardim#67
+
+**Recent workflows:** [🌱 Jardim · 106/merge · pull\_request · success](https://github.com/rodkisten/jardim/actions/runs/50281889259) · [🌻 Jardim · PR preview · success](https://github.com/rodkisten/jardim/actions/runs/50281889258)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -34,7 +36,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#178
 
-**Recent workflows:** [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50213692534) · [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50207728910) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50071542372)
+**Recent workflows:** [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50282868265) · [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50254828568) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50071542372)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
