@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 16 open PRs, 3 healthy, 5 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 17 open PRs, 3 healthy, 5 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -10,17 +10,17 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/orb) · [All PRs](https://github.com/rodkisten/orb/pulls) · [Issues](https://github.com/rodkisten/orb/issues) · [Actions](https://github.com/rodkisten/orb/actions)
 
-**Pull requests:** rodkisten/orb#61 · rodkisten/orb#60
+**Pull requests:** rodkisten/orb#62 · rodkisten/orb#61
 
-**Recent workflows:** [🪐 ORB · Production · Auto · feat(api): register persistent reconciliation step MCP tool \[deploy:api\] · success](https://github.com/rodkisten/orb/actions/runs/50457042926) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/50456956872) · [🪐 ORB · CI · feat(api): register persistent reconciliation step MCP tool \[deploy:api\] · success](https://github.com/rodkisten/orb/actions/runs/50456956628)
+**Recent workflows:** [🪐 ORB · Production · Auto · Merge pull request #60 from rodkisten/feat/host-agent-error-diagnostics feat: correlate hos · success](https://github.com/rodkisten/orb/actions/runs/50513911793) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/50513797282) · [🪐 ORB · CI · Merge pull request #60 from rodkisten/feat/host-agent-error-diagnostics feat: correlate host-agent worktre · success](https://github.com/rodkisten/orb/actions/runs/50513796873)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
 [Repository](https://github.com/rodkisten/jardim) · [All PRs](https://github.com/rodkisten/jardim/pulls) · [Issues](https://github.com/rodkisten/jardim/issues) · [Actions](https://github.com/rodkisten/jardim/actions)
 
-**Pull requests:** rodkisten/jardim#109 · rodkisten/jardim#67
+**Pull requests:** rodkisten/jardim#111 · rodkisten/jardim#110 · rodkisten/jardim#67
 
-**Recent workflows:** [🌱 Jardim · 109/merge · pull\_request · success](https://github.com/rodkisten/jardim/actions/runs/50471701834) · [🌻 JA · Repair PR lockfile · success](https://github.com/rodkisten/jardim/actions/runs/50471701803) · [🌻 Jardim · PR preview · success](https://github.com/rodkisten/jardim/actions/runs/50471701789)
+**Recent workflows:** [🌻 Jardim · PR preview · success](https://github.com/rodkisten/jardim/actions/runs/50500793323) · [🌱 Jardim · 110/merge · pull\_request · success](https://github.com/rodkisten/jardim/actions/runs/50500793304) · [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/50492436497)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -36,7 +36,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#178
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50477662939) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50300383773) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50292780810)
+**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50507420549) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50487617947) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50292780810)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
