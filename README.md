@@ -12,7 +12,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/orb#61 · rodkisten/orb#60
 
-**Recent workflows:** [🪐 ORB · Production · Auto · fix(orb): improve dependency preparation diagnostics and cache reuse \[deploy\] · success](https://github.com/rodkisten/orb/actions/runs/50411988563) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/50411829849) · [🪐 ORB · CI · fix(orb): improve dependency preparation diagnostics and cache reuse \[deploy\] · success](https://github.com/rodkisten/orb/actions/runs/50411829728)
+**Recent workflows:** [🪐 ORB · Production · Auto · fix(api): distinguish prepublication reconciliation from ambiguous retries \[deploy:api\] · success](https://github.com/rodkisten/orb/actions/runs/50428661888) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/50428567817) · [🪐 ORB · CI · fix(api): distinguish prepublication reconciliation from ambiguous retries \[deploy:api\] · success](https://github.com/rodkisten/orb/actions/runs/50428567636)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
@@ -20,7 +20,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/jardim#67
 
-**Recent workflows:** [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/50411402990) · [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/50411402842) · [🌻 JA · Repair PR lockfile · success](https://github.com/rodkisten/jardim/actions/runs/50397508621)
+**Recent workflows:** [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/50420358497) · [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/50420358482) · [🌻 JA · Repair PR lockfile · success](https://github.com/rodkisten/jardim/actions/runs/50397508621)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -36,7 +36,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#178
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50411955748) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50300383773) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50292780810)
+**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50446446478) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50300383773) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50292780810)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
