@@ -12,7 +12,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/orb#68 · rodkisten/orb#67 · rodkisten/orb#62 · rodkisten/orb#61
 
-**Recent workflows:** [🪐 ORB · Format with Rod Actions · failure](https://github.com/rodkisten/orb/actions/runs/50667385013) · [🧪 Browser · Prisma · success](https://github.com/rodkisten/orb/actions/runs/50656744977) · [🪐 ORB · PR preview · success](https://github.com/rodkisten/orb/actions/runs/50656744975)
+**Recent workflows:** [🪐 ORB · Format with Rod Actions · failure](https://github.com/rodkisten/orb/actions/runs/50670792050) · [🧪 Browser · Prisma · success](https://github.com/rodkisten/orb/actions/runs/50670791766) · [🪐 ORB · PR preview · success](https://github.com/rodkisten/orb/actions/runs/50670791722)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
@@ -36,7 +36,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#178
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50668427138) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50626090717) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50292780810)
+**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50688431832) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50626090717) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50292780810)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
