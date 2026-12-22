@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 19 open PRs, 2 healthy, 5 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 18 open PRs, 3 healthy, 4 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -12,15 +12,15 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/orb#70 · rodkisten/orb#68 · rodkisten/orb#61
 
-**Recent workflows:** [🪐 ORB · Maintenance · failure](https://github.com/rodkisten/orb/actions/runs/50715646437) · [🪐 ORB · CI · Merge pull request #62 from rodkisten/feat/media-asr-service feat(media): private audio transcription serv · success](https://github.com/rodkisten/orb/actions/runs/50715646037) · [🪐 Orb Media · OCR · success](https://github.com/rodkisten/orb/actions/runs/50715645712)
+**Recent workflows:** [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/51094240450) · [🪐 ORB · CI · fix(prisma): synchronize packaged capture protocol with canonical source · success](https://github.com/rodkisten/orb/actions/runs/51094239652) · [🧪 Host Agent · Runtime tests · success](https://github.com/rodkisten/orb/actions/runs/51094239369)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
 [Repository](https://github.com/rodkisten/jardim) · [All PRs](https://github.com/rodkisten/jardim/pulls) · [Issues](https://github.com/rodkisten/jardim/issues) · [Actions](https://github.com/rodkisten/jardim/actions)
 
-**Pull requests:** rodkisten/jardim#111 · rodkisten/jardim#110 · rodkisten/jardim#67
+**Pull requests:** rodkisten/jardim#111 · rodkisten/jardim#67
 
-**Recent workflows:** [🌻 JA · Rod Universal Format · startup\_failure](https://github.com/rodkisten/jardim/actions/runs/50865753647) · [🌻 JA · 📦 Update pnpm lockfile · success](https://github.com/rodkisten/jardim/actions/runs/50862862943) · [🌻 Jardim · PR preview · success](https://github.com/rodkisten/jardim/actions/runs/50500793323)
+**Recent workflows:** [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/51041059525) · [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/51041059502) · [🌻 JA · Rod Universal Format · startup\_failure](https://github.com/rodkisten/jardim/actions/runs/50865753647)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -36,7 +36,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#179 · rodkisten/userscripts-cf#178
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/51014523099) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50838051606) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50292780810)
+**Recent workflows:** [📝 Review annotations · schedule · queued](https://github.com/rodkisten/userscripts-cf/actions/runs/51112746539) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/51080808325) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50292780810)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
