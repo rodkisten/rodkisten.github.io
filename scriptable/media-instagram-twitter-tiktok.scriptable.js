@@ -39,7 +39,7 @@ const CONFIG = {
     showResultInStandaloneTable: true,
 
     primary: {
-      url: "https://xtelegram-cf.migos.club/send",
+      url: "https://relay.migos.club/send",
       token: "12345678",
       timeoutSeconds: 120,
     },
