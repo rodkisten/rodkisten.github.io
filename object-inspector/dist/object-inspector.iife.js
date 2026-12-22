@@ -1,4 +1,4 @@
-/* Auto-generated from object-inspector/object-inspector.ts. at 12/3/2026, 4:52:15 PM Do not edit directly. */
+/* Auto-generated from object-inspector/object-inspector.ts. at 12/22/2026, 9:33:48 AM Do not edit directly. */
 var RodObjectInspector = (function() {
 
 // \0rolldown/runtime.js

@@ -1,4 +1,4 @@
-/* Auto-generated from elements/elements.ts. at 12/3/2026, 4:52:15 PM Do not edit directly. */
+/* Auto-generated from elements/elements.ts. at 12/22/2026, 9:33:48 AM Do not edit directly. */
 var RodElements = (function() {
 
 // \0rolldown/runtime.js
@@ -98,7 +98,6 @@ var RodElements = (function() {
 		const SIGNATURE = "__rodElements__";
 		const GLOBAL_NAME = "RodElements";
 		const roots = [];
-		const localRoot = globalThis;
 		function isObjectLike(value) {
 			return value !== null && (typeof value === "object" || typeof value === "function");
 		}
@@ -112,7 +111,7 @@ var RodElements = (function() {
 			const root = value;
 			if (!roots.includes(root)) roots.push(root);
 		}
-		addRoot(localRoot);
+		addRoot(globalThis);
 		if (typeof window !== "undefined") addRoot(window);
 		if (typeof self !== "undefined") addRoot(self);
 		try {
