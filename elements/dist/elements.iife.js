@@ -1,4 +1,4 @@
-/* Auto-generated from elements/elements.ts. at 12/24/2026, 7:37:32 PM Do not edit directly. */
+/* Auto-generated from elements/elements.ts. at 12/24/2026, 7:41:59 PM Do not edit directly. */
 var RodElements = (function() {
 
 // \0rolldown/runtime.js
