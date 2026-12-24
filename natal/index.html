@@ -14,6 +14,9 @@
       .controls label { display:grid; gap:6px; font-size:13px; }
       .controls select,.controls input { width:100%; min-width:0; font-size:16px; }
       .controls summary { cursor:pointer; }
+      .controls fieldset { min-width:0; border:1px solid #d4cec3; border-radius:8px; margin:12px 0; padding:12px; }
+      .controls textarea { width:100%; font:16px system-ui; resize:vertical; }
+      .controls legend { color:#971f26; font-weight:600; }
       @media print { .controls { display:none; } }
       * {
         box-sizing: border-box;
@@ -84,6 +87,8 @@
       <label>Espaço antes da Encarnação<input id="quoteGap" type="range" min="40" max="90" value="71"></label>
       <label>Entrelinha da Encarnação<input id="quoteLeading" type="range" min="80" max="110" value="88"></label>
       <label>Espaço antes da saudação<input id="footerGap" type="range" min="50" max="130" value="102"></label>
+      <fieldset id="steps"><legend>Etapas da timeline</legend></fieldset>
+      <button type="button" id="resetSettings">Restaurar configurações</button>
     </details>
     <canvas
       id="poster"
@@ -109,6 +114,28 @@
       for (const option of control("serif").options) control("quoteFont").append(option.cloneNode(true));
       control("quoteFont").value = "";
       let quoteFamily = serif, footerFamily = heading;
+      const storageKey = "natal-editor-v5";
+      const defaults = [
+        ["Um filho nos foi dado; [...] Conselheiro admirável, Deus forte, Pai eterno, Príncipe da paz.","ISAÍAS 9,5"],
+        ["Eis que conceberás e darás à luz um filho, e lhe porás o nome de Jesus.","LUCAS 1,31"],
+        ["Eis aqui a serva do Senhor. Faça-se em mim segundo a tua palavra.","LUCAS 1,38"],
+        ["Quando um profundo silêncio envolvia todas as coisas [...] vossa palavra todo-poderosa desceu dos céus.","SABEDORIA 18,14-15"],
+        ["Hoje vos nasceu na Cidade de Davi um Salvador, que é o Cristo Senhor.","LUCAS 2,11"]
+      ];
+      defaults.forEach(([verse,reference],i)=>{
+        const group=document.createElement("fieldset");
+        group.innerHTML='<legend>Etapa '+(i+1)+'</legend><label>Versículo<textarea rows="3" id="verse'+i+'"></textarea></label><label>Referência<input type="text" id="reference'+i+'"></label><label>Posição da referência<select id="position'+i+'"><option value="below">Abaixo</option><option value="inline">Na mesma linha</option></select></label>';
+        control("steps").append(group);
+        control("verse"+i).value=verse;
+        control("reference"+i).value=reference;
+      });
+      const settings=()=>Array.from(document.querySelectorAll(".controls select,.controls textarea,.controls input:not([type=file])"));
+      function persist(){try{localStorage.setItem(storageKey,JSON.stringify(Object.fromEntries(settings().map(el=>[el.id,el.value]))));}catch{}}
+      let saved={};
+      try{saved=JSON.parse(localStorage.getItem(storageKey)||"{}")||{};}catch{}
+      for(const el of settings()) if(typeof saved[el.id]==="string" && !(el.id==="heading" && saved[el.id]==="Trouble Font")) el.value=saved[el.id];
+      control("resetSettings").onclick=()=>{if(confirm("Restaurar os textos e ajustes originais?")){localStorage.removeItem(storageKey);location.reload();}};
+
       const aligned = (mode, left, right, width) => mode === "center" ? (left + right - width) / 2 : mode === "right" ? right - width : left;
       function alignedRef(t,left,right,y,mode) {
         font(23,sans,500);
@@ -238,7 +265,11 @@
           max = 898;
         let y = 790;
         const dots = [];
+        let stepIndex=0;
         function verse(t, r, opts = {}) {
+          const i=stepIndex++;
+          t=control("verse"+i).value;
+          r=control("reference"+i).value;
           dots.push(y - 10);
           let size = opts.size || 32;
           let end = block(
@@ -252,8 +283,16 @@
             opts.color || ink,
             opts.italic || false,
           );
-          ref(r, a, end + 27);
-          y = end + 27 + (opts.gap || 48) + val("spacing") - 48;
+          let refY=end+27;
+          if(control("position"+i).value==="inline"){
+            font(size,serif,opts.weight||400,opts.italic||false);
+            const last=lines(t,max).at(-1)||"";
+            const rx=a+x.measureText(last).width+14;
+            font(23,sans,500);
+            if(rx+x.measureText(r).width<=a+max){ref(r,rx,end);refY=end;}
+            else ref(r,a,refY);
+          }else ref(r,a,refY);
+          y = refY + (opts.gap || 48) + val("spacing") - 48;
         }
         verse(
           "Um filho nos foi dado; [...] Conselheiro admirável, Deus forte, Pai eterno, Príncipe da paz.",
@@ -372,7 +411,13 @@
           if (current === revision) control("status").textContent = e.message;
         }
       }
-      document.querySelectorAll(".controls select,.controls input[type=range]").forEach(el => el.addEventListener("input", refresh));
+      let editTimer;
+      settings().forEach(el=>el.addEventListener("input",()=>{
+        persist();
+        control("save").disabled=true;
+        clearTimeout(editTimer);
+        editTimer=setTimeout(refresh,120);
+      }));
       control("custom").addEventListener("change", async () => {
         try {
           const file = control("custom").files[0];
@@ -382,11 +427,12 @@
           document.fonts.add(face);
           try { const db = await fontDB(); const tx = db.transaction("fonts","readwrite"); tx.objectStore("fonts").put(file,"trouble"); } catch {}
           control("heading").value = "Trouble Font";
+          persist();
           await refresh();
         } catch(e) { control("status").textContent = e.message; }
       });
       start().then(async () => {
-        try { const db=await fontDB(); const file=await new Promise((resolve,reject)=>{const req=db.transaction("fonts").objectStore("fonts").get("trouble");req.onsuccess=()=>resolve(req.result);req.onerror=reject;}); if(file){const face=new FontFace("Trouble Font",await file.arrayBuffer());await face.load();document.fonts.add(face);control("heading").value="Trouble Font";} } catch {}
+        try { const db=await fontDB(); const file=await new Promise((resolve,reject)=>{const req=db.transaction("fonts").objectStore("fonts").get("trouble");req.onsuccess=()=>resolve(req.result);req.onerror=reject;}); if(file){const face=new FontFace("Trouble Font",await file.arrayBuffer());await face.load();document.fonts.add(face);control("heading").value=saved.heading && saved.heading!=="Trouble Font" ? saved.heading : "Trouble Font";} } catch {}
         return refresh();
       }).catch(() => {
         document.querySelector("#status").textContent = "Falha ao carregar fontes ou imagem. Recarregue a página.";
