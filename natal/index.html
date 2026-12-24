@@ -87,6 +87,20 @@
       <label>Espaço antes da Encarnação<input id="quoteGap" type="range" min="40" max="90" value="71"></label>
       <label>Entrelinha da Encarnação<input id="quoteLeading" type="range" min="80" max="110" value="88"></label>
       <label>Espaço antes da saudação<input id="footerGap" type="range" min="50" max="130" value="102"></label>
+      <fieldset><legend>Direção de arte · refinamento</legend>
+      <p>Experimente reduzir a granulação, suavizar o caminho e equilibrar a abertura com a saudação. Seus ajustes atuais serão preservados.</p>
+      <label>Escala do título<input id="titleScale" type="range" min="85" max="125" value="100"></label>
+      <label>Respiro da identificação<input id="mastGap" type="range" min="0" max="24" value="8"></label>
+      <label>Raio dos pontos<input id="dotSize" type="range" min="2" max="7" step="0.5" value="4"></label>
+      <label>Espessura do fio<input id="threadWidth" type="range" min="0.5" max="3" step="0.25" value="1"></label>
+      <label>Tamanho da aspa<input id="quoteMark" type="range" min="50" max="120" value="88"></label>
+      <label>Distância da aspa<input id="markGap" type="range" min="40" max="90" value="60"></label>
+      <label>Largura do Glória<input id="gloryWidth" type="range" min="600" max="936" value="820"></label>
+      <label>Escala da saudação<input id="footerScale" type="range" min="85" max="120" value="105"></label>
+      <label>Entrelinha da saudação<input id="footerLeading" type="range" min="55" max="85" value="64"></label>
+      <label>Margem inferior mínima<input id="bottomMargin" type="range" min="45" max="130" value="80"></label>
+      <button type="button" id="editorialPreset">Aplicar refinamento sugerido</button>
+      </fieldset>
       <fieldset id="steps"><legend>Etapas da timeline</legend></fieldset>
       <button type="button" id="resetSettings">Restaurar configurações</button>
     </details>
@@ -194,7 +208,7 @@
       }
       function dot(y) {
         x.beginPath();
-        x.arc(80, y, 5, 0, Math.PI * 2);
+        x.arc(80, y, val("dotSize"), 0, Math.PI * 2);
         x.fillStyle = red;
         x.fill();
       }
@@ -237,8 +251,10 @@
           let s = Math.min(size, (size * 936) / w);
           text(t, 72, y, s, family, 400);
         }
-        headline("UM MENINO", 255, 158);
-        headline("NOS NASCEU.", 255 + val("leading"), 158);
+        const titleSize=158*val("titleScale")/100;
+        const titleY=255+val("mastGap");
+        headline("UM MENINO",titleY,titleSize);
+        headline("NOS NASCEU.",titleY+val("leading"),titleSize);
         const iw = 936,
           ih = 330,
           ratio = iw / ih,
@@ -329,7 +345,7 @@
         y += val("quoteGap") - 56;
         dots.push(y - 10);
         x.strokeStyle = "#c9b7ad";
-        x.lineWidth = 1.5;
+        x.lineWidth = val("threadWidth");
         x.beginPath();
         x.moveTo(80, dots[0]);
         x.lineTo(80, dots.at(-1));
@@ -345,7 +361,7 @@
         font(qs, quoteFamily, 700);
         const qwidth = Math.max(x.measureText("E o Verbo se fez carne").width,x.measureText("e habitou entre nós.").width);
         const qx = aligned(mode,174,1008,qwidth);
-        text("“", qx-68, y + 29, 112, quoteFamily, 700, red);
+        text("“", qx-val("markGap"), y + val("quoteMark")*0.26, val("quoteMark"), quoteFamily, 700, red);
         for (const [i,line] of ["E o Verbo se fez carne","e habitou entre nós."].entries()) {
           font(qs,quoteFamily,700);
           text(line,aligned(mode,qx,qx+qwidth,x.measureText(line).width),y+i*qs*val("quoteLeading")/100,qs,quoteFamily,700);
@@ -354,17 +370,17 @@
         y += qs * val("quoteLeading") / 100 + 83;
         const gm = control("gloryAlign").value;
         font(30,serif);
-        const gl = lines("Glória a Deus no mais alto dos céus e paz na terra aos homens por ele amados.",936);
+        const gl = lines("Glória a Deus no mais alto dos céus e paz na terra aos homens por ele amados.",val("gloryWidth"));
         gl.forEach((line,i)=>{font(30,serif);text(line,aligned(gm,72,1008,x.measureText(line).width),y+i*37,30);});
         const end = y+(gl.length-1)*37;
         alignedRef("LUCAS 2,14",72,1008,end+27,gm);
-        const fy = Math.min(1720, end + val("footerGap") + 50);
-        headline("FELIZ NATAL", fy, 91, footerFamily);
-        headline("A VOCÊ E SUA FAMÍLIA!", fy + 66, 64, footerFamily);
+        const fy = Math.min(1920-val("bottomMargin")-val("footerLeading")-49, end + val("footerGap") + 50);
+        headline("FELIZ NATAL", fy, 91*val("footerScale")/100, footerFamily);
+        headline("A VOCÊ E SUA FAMÍLIA!", fy + val("footerLeading"), 64*val("footerScale")/100, footerFamily);
         text(
           "Um abraço de alegria e fé do Rod e família.",
           72,
-          fy + 115,
+          fy + val("footerLeading") + 49,
           32,
           serif,
           500,
@@ -411,6 +427,11 @@
           if (current === revision) control("status").textContent = e.message;
         }
       }
+      control("editorialPreset").onclick=()=>{
+        const preset={noise:14,texture:65,titleScale:103,mastGap:8,dotSize:3.5,threadWidth:1,quoteMark:88,markGap:60,gloryWidth:820,footerScale:108,footerLeading:64,bottomMargin:80,quoteAlign:"center",gloryAlign:"center"};
+        for(const [id,value] of Object.entries(preset))control(id).value=value;
+        persist();refresh();
+      };
       let editTimer;
       settings().forEach(el=>el.addEventListener("input",()=>{
         persist();
