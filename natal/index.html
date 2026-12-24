@@ -101,6 +101,13 @@
       <label>Margem inferior mínima<input id="bottomMargin" type="range" min="45" max="130" value="80"></label>
       <button type="button" id="editorialPreset">Aplicar refinamento sugerido</button>
       </fieldset>
+      <fieldset><legend>Fotografia e Encarnação</legend>
+      <label>Fotografia<select id="photoWidth"><option value="inset">Com margens</option><option value="full">Full width</option></select></label>
+      <label>Fundo da Encarnação<select id="quoteBackground"><option value="paper">Papel original</option><option value="red">Carmim texturizado</option><option value="black">Preto texturizado</option></select></label>
+      <label>Largura da faixa<select id="bandWidth"><option value="full">Full width</option><option value="inset">Com margens</option></select></label>
+      <label>Textura da faixa<input id="bandGrain" type="range" min="0" max="35" value="16"></label>
+      <label>Respiro interno da faixa<input id="bandPadding" type="range" min="12" max="45" value="24"></label>
+      </fieldset>
       <fieldset id="steps"><legend>Etapas da timeline</legend></fieldset>
       <button type="button" id="resetSettings">Restaurar configurações</button>
     </details>
@@ -255,7 +262,7 @@
         const titleY=255+val("mastGap");
         headline("UM MENINO",titleY,titleSize);
         headline("NOS NASCEU.",titleY+val("leading"),titleSize);
-        const iw = 936,
+        const iw = control("photoWidth").value==="full" ? 1080 : 936,
           ih = 330,
           ratio = iw / ih,
           sw = photo.width,
@@ -272,7 +279,7 @@
           (sh - ch) / 2,
           cw,
           ch,
-          72,
+          (1080-iw)/2,
           405,
           iw,
           ih,
@@ -343,7 +350,11 @@
           { gap: 56 },
         );
         y += val("quoteGap") - 56;
-        dots.push(y - 10);
+        const band = control("quoteBackground").value;
+        const hasBand = band !== "paper";
+        const pad = hasBand ? val("bandPadding") : 0;
+        if(!hasBand) dots.push(y - 10);
+        y += hasBand ? pad+30 : 0;
         x.strokeStyle = "#c9b7ad";
         x.lineWidth = val("threadWidth");
         x.beginPath();
@@ -361,13 +372,29 @@
         font(qs, quoteFamily, 700);
         const qwidth = Math.max(x.measureText("E o Verbo se fez carne").width,x.measureText("e habitou entre nós.").width);
         const qx = aligned(mode,174,1008,qwidth);
-        text("“", qx-val("markGap"), y + val("quoteMark")*0.26, val("quoteMark"), quoteFamily, 700, red);
+        const quoteInk=hasBand?"#f5f3ec":ink;
+        if(hasBand){
+          const bx=control("bandWidth").value==="full"?0:72;
+          const by=Math.floor(y-qs-pad);
+          const bw=1080-2*bx;
+          const bh=Math.ceil(qs+qs*val("quoteLeading")/100+42+2*pad);
+          x.fillStyle=band==="red"?red:ink;
+          x.fillRect(bx,by,bw,bh);
+          const pixels=x.getImageData(bx,by,bw,bh);
+          for(let i=0;i<pixels.data.length;i+=4){
+            const n=(random()+random()-1)*val("bandGrain");
+            for(let k=0;k<3;k++)pixels.data[i+k]+=n;
+          }
+          x.putImageData(pixels,bx,by);
+        }
+        text("“", qx-val("markGap"), y + val("quoteMark")*0.26, val("quoteMark"), quoteFamily, 700, hasBand?quoteInk:red);
         for (const [i,line] of ["E o Verbo se fez carne","e habitou entre nós."].entries()) {
           font(qs,quoteFamily,700);
-          text(line,aligned(mode,qx,qx+qwidth,x.measureText(line).width),y+i*qs*val("quoteLeading")/100,qs,quoteFamily,700);
+          text(line,aligned(mode,qx,qx+qwidth,x.measureText(line).width),y+i*qs*val("quoteLeading")/100,qs,quoteFamily,700,quoteInk);
         }
-        alignedRef("JOÃO 1,14",qx,qx+qwidth,y+qs*val("quoteLeading")/100+31,mode);
-        y += qs * val("quoteLeading") / 100 + 83;
+        font(23,sans,500);
+        text("JOÃO 1,14",aligned(mode,qx,qx+qwidth,x.measureText("JOÃO 1,14").width),y+qs*val("quoteLeading")/100+31,23,sans,500,hasBand?quoteInk:red);
+        y += qs * val("quoteLeading") / 100 + 83 + pad;
         const gm = control("gloryAlign").value;
         font(30,serif);
         const gl = lines("Glória a Deus no mais alto dos céus e paz na terra aos homens por ele amados.",val("gloryWidth"));
