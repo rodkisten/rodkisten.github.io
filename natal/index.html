@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Nativitas Domini · Rod e família</title>
     <style>
-      @import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&family=Fraunces:ital,wght@0,400;0,700;1,500&display=swap");
+      @import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Bebas+Neue&family=Fraunces:ital,wght@0,400;0,700;1,500&display=swap");
       * {
         box-sizing: border-box;
       }
@@ -135,17 +135,44 @@
       function draw() {
         x.fillStyle = paper;
         x.fillRect(0, 0, 1080, 1920);
+        const wash = x.createRadialGradient(420, 680, 80, 540, 960, 1200);
+        wash.addColorStop(0, "rgba(255,255,255,0.22)");
+        wash.addColorStop(1, "rgba(128,101,68,0.065)");
+        x.fillStyle = wash;
+        x.fillRect(0, 0, 1080, 1920);
+        const grain = x.getImageData(0, 0, 1080, 1920);
+        let seed = 25122026;
+        function random() {
+          seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0;
+          return seed / 4294967296;
+        }
+        for (let i = 0; i < grain.data.length; i += 4) {
+          const n = (random() + random() - 1) * 15;
+          for (let k = 0; k < 3; k++) grain.data[i + k] += n;
+        }
+        x.putImageData(grain, 0, 0);
+        x.save();
+        for (let i = 0; i < 11000; i++) {
+          x.strokeStyle = i % 2 ? "rgba(99,77,52,0.035)" : "rgba(255,255,255,0.12)";
+          const px = random() * 1080, py = random() * 1920;
+          x.lineWidth = 0.65;
+          x.beginPath();
+          x.moveTo(px, py);
+          x.lineTo(px + random() * 5 - 2.5, py + random() * 3);
+          x.stroke();
+        }
+        x.restore();
         x.textBaseline = "alphabetic";
         text("25.12", 72, 103, 30, sans, 700, red);
         text("NATIVITAS DOMINI", 72, 135, 25, sans, 500);
         function headline(t, y, size) {
-          font(size, sans, 800);
+          font(size, '"Bebas Neue"', 400);
           let w = x.measureText(t).width;
           let s = Math.min(size, (size * 936) / w);
-          text(t, 72, y, s, sans, 800);
+          text(t, 72, y, s, '"Bebas Neue"', 400);
         }
-        headline("UM MENINO", 255, 142);
-        headline("NOS NASCEU.", 375, 142);
+        headline("UM MENINO", 255, 158);
+        headline("NOS NASCEU.", 375, 158);
         const iw = 936,
           ih = 330,
           ratio = iw / ih,
@@ -267,8 +294,10 @@
       }
       async function start() {
         await photo.decode();
-        await Promise.allSettled([
-          document.fonts.load('800 142px "Barlow Condensed"'),
+        await Promise.all([
+          document.fonts.load('400 158px "Bebas Neue"'),
+          document.fonts.load('500 25px "Barlow Condensed"'),
+          document.fonts.load('700 30px "Barlow Condensed"'),
           document.fonts.load("400 32px Fraunces"),
           document.fonts.load("700 55px Fraunces"),
           document.fonts.load("italic 500 36px Fraunces"),
@@ -277,7 +306,12 @@
         document.querySelector("#status").textContent =
           "Pronto para exportar · 9:16";
       }
-      start();
+      document.querySelector("#save").disabled = true;
+      start().then(() => {
+        document.querySelector("#save").disabled = false;
+      }).catch(() => {
+        document.querySelector("#status").textContent = "Falha ao carregar fontes ou imagem. Recarregue a página.";
+      });
       document.querySelector("#save").onclick = () => {
         c.toBlob((blob) => {
           const a = document.createElement("a");
