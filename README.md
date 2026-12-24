@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 18 open PRs, 3 healthy, 5 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 20 open PRs, 2 healthy, 6 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -10,9 +10,9 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/orb) · [All PRs](https://github.com/rodkisten/orb/pulls) · [Issues](https://github.com/rodkisten/orb/issues) · [Actions](https://github.com/rodkisten/orb/actions)
 
-**Pull requests:** rodkisten/orb#70 · rodkisten/orb#68 · rodkisten/orb#61
+**Pull requests:** rodkisten/orb#71 · rodkisten/orb#70 · rodkisten/orb#68 · rodkisten/orb#61
 
-**Recent workflows:** [🪐 ORB · Production · Auto · feat(prisma): integrate bounded capture readiness \[deploy\] · success](https://github.com/rodkisten/orb/actions/runs/51334501793) · [🪐 ORB · Maintenance · success](https://github.com/rodkisten/orb/actions/runs/51334298658) · [🪐 ORB · CI · feat(prisma): integrate bounded capture readiness \[deploy\] · success](https://github.com/rodkisten/orb/actions/runs/51334297945)
+**Recent workflows:** [🧪 Host Agent · Runtime tests · success](https://github.com/rodkisten/orb/actions/runs/51616938185) · [🪐 ORB · PR preview · success](https://github.com/rodkisten/orb/actions/runs/51616938138) · [🪐 ORB · CI · refactor(orb): simplify monorepo topology and introduce Turborepo task orchestration · success](https://github.com/rodkisten/orb/actions/runs/51616938112)
 
 <a href="https://github.com/rodkisten/jardim"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/jardim-dark.svg"><img alt="Jardim project status" src="assets/projects/jardim-light.svg" width="800"></picture></a>
 
@@ -36,7 +36,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#179 · rodkisten/userscripts-cf#178
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/51562954184) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/51350597949) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50292780810)
+**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/51632235691) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/51600852797) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50292780810)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
@@ -72,9 +72,9 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/github) · [All PRs](https://github.com/rodkisten/github/pulls) · [Issues](https://github.com/rodkisten/github/issues) · [Actions](https://github.com/rodkisten/github/actions)
 
-**Pull requests:** rodkisten/github#21
+**Pull requests:** rodkisten/github#22 · rodkisten/github#21
 
-**Recent workflows:** [🔐 Dependency audit · success](https://github.com/rodkisten/github/actions/runs/50876463871) · [🧪 Validate TypeScript Actions · success](https://github.com/rodkisten/github/actions/runs/50569251577) · [🚀 \[main\] · Execução manual por @rodkisten · success](https://github.com/rodkisten/github/actions/runs/50569251568)
+**Recent workflows:** [🧬 Code Standards · success](https://github.com/rodkisten/github/actions/runs/51616495130) · [🚀 \[main\] · Execução manual por @rodkisten · success](https://github.com/rodkisten/github/actions/runs/51616495109) · [🧪 Validate TypeScript Actions · success](https://github.com/rodkisten/github/actions/runs/51616495101)
 
 <a href="https://github.com/rodkisten/ejc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ejc-dark.svg"><img alt="EJC project status" src="assets/projects/ejc-light.svg" width="800"></picture></a>
 
