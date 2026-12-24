@@ -103,9 +103,9 @@
       </fieldset>
       <fieldset><legend>Fotografia e Encarnação</legend>
       <label>Fotografia<select id="photoWidth"><option value="inset">Com margens</option><option value="full">Full width</option></select></label>
-      <label>Fundo da Encarnação<select id="quoteBackground"><option value="paper">Papel original</option><option value="red">Carmim texturizado</option><option value="black">Preto texturizado</option></select></label>
+      <label>Fundo da Encarnação<select id="quoteBackground"><option value="paper">Papel original</option><option value="red">Carmim texturizado</option><option value="stain">Marca carmim orgânica</option><option value="black">Preto texturizado</option></select></label>
       <label>Largura da faixa<select id="bandWidth"><option value="full">Full width</option><option value="inset">Com margens</option></select></label>
-      <label>Textura da faixa<input id="bandGrain" type="range" min="0" max="35" value="16"></label>
+      <label>Irregularidade da marca<input id="stainEdge" type="range" min="0" max="24" value="10"></label><label>Absorção do pigmento<input id="stainInk" type="range" min="0" max="35" value="16"></label><label>Textura da faixa<input id="bandGrain" type="range" min="0" max="35" value="16"></label>
       <label>Respiro interno da faixa<input id="bandPadding" type="range" min="12" max="55" value="30"></label>
       </fieldset>
       <fieldset><legend>Acabamento final</legend>
@@ -142,6 +142,7 @@
       const control = id => document.getElementById(id);
       const val = id => Number(control(id).value);
       for (const option of control("serif").options) control("quoteFont").append(option.cloneNode(true));
+      for(const option of control("heading").options) control("quoteFont").append(option.cloneNode(true));
       control("quoteFont").value = "";
       let quoteFamily = serif, footerFamily = heading;
       const storageKey = "natal-editor-v5";
@@ -390,15 +391,30 @@
         );
         font(qs, quoteFamily, 700);
         const qwidth = Math.max(x.measureText("E o Verbo se fez carne").width,x.measureText("e habitou entre nós.").width);
-        const qx = mode==="center" ? (1080-qwidth+val("markGap"))/2 : aligned(mode,174,1008,qwidth);
+        const qx = mode==="center" ? (1080-qwidth)/2 : aligned(mode,174,1008,qwidth);
         const quoteInk=hasBand?"#f5f3ec":ink;
         if(hasBand){
           const bx=control("bandWidth").value==="full"?0:72;
           const by=Math.floor(y-qs-pad);
           const bw=1080-2*bx;
           const bh=Math.ceil(qs+qs*val("quoteLeading")/100+42+2*pad);
-          x.fillStyle=band==="red"?control("bandColor").value:ink;
-          x.fillRect(bx,by,bw,bh);
+          x.fillStyle=band==="black"?ink:control("bandColor").value;
+          if(band==="stain"){
+            x.save();
+            x.beginPath();
+            const edge=val("stainEdge");
+            for(let j=0;j<=bw;j+=4){
+              const yy=by+edge*(0.35*Math.sin(j/23)+0.25*Math.sin(j/7)+0.4*(random()-0.5));
+              if(j===0)x.moveTo(bx+j,yy);else x.lineTo(bx+j,yy);
+            }
+            for(let j=bw;j>=0;j-=4)x.lineTo(bx+j,by+bh+edge*(0.35*Math.sin(j/31)+0.25*Math.sin(j/9)+0.4*(random()-0.5)));
+            x.closePath();x.fill();x.clip();
+            for(let j=0;j<1800;j++){
+              x.fillStyle="rgba(245,243,236,"+(random()*val("stainInk")/350)+")";
+              x.fillRect(bx+random()*bw,by+random()*bh,1+random()*7,1+random()*3);
+            }
+            x.restore();
+          }else x.fillRect(bx,by,bw,bh);
           const pixels=x.getImageData(bx,by,bw,bh);
           for(let i=0;i<pixels.data.length;i+=4){
             const n=(random()+random()-1)*val("bandGrain");
@@ -406,7 +422,7 @@
           }
           x.putImageData(pixels,bx,by);
         }
-        text("“", qx-val("markGap"), y + val("quoteMark")*0.26, val("quoteMark"), quoteFamily, 700, hasBand?quoteInk:red);
+        text("“", Math.max(12,qx-val("markGap")), y + val("quoteMark")*0.26, val("quoteMark"), serif, 700, hasBand?quoteInk:red);
         for (const [i,line] of ["E o Verbo se fez carne","e habitou entre nós."].entries()) {
           font(qs,quoteFamily,700);
           text(line,aligned(mode,qx,qx+qwidth,x.measureText(line).width),y+i*qs*val("quoteLeading")/100,qs,quoteFamily,700,quoteInk);
@@ -464,11 +480,11 @@
           if (current !== revision) return;
           if (loaded.some(fonts => !fonts.length)) throw new Error("Carregue o arquivo da fonte selecionada.");
           const q = control("quoteFont").value || b, ff = control("footerFont").value;
-          const additional = await Promise.all([document.fonts.load('700 55px "'+q+'"'),document.fonts.load('400 91px "'+ff+'"')]);
+          const additional = await Promise.all([document.fonts.load('700 55px "'+q+'"'),document.fonts.load('400 91px "'+ff+'"'),document.fonts.load('400 55px "Bebas Neue"')]);
           if(current !== revision) return;
           if(additional.some(fonts=>!fonts.length)) throw Error("Fonte indisponível.");
-          heading = '"' + h + '"'; serif = '"' + b + '"'; sans = '"' + r + '"';
-          quoteFamily = '"'+q+'"'; footerFamily = '"'+ff+'"';
+          heading = '"' + h + '", "Bebas Neue", sans-serif'; serif = '"' + b + '"'; sans = '"' + r + '"';
+          quoteFamily = '"'+q+'", "Bebas Neue", sans-serif'; footerFamily = '"'+ff+'", "Bebas Neue", sans-serif';
           draw();
           control("status").textContent = "Pronto para exportar · 9:16";
           control("save").disabled = false;
