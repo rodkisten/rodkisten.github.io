@@ -1,4 +1,4 @@
-/* Auto-generated from toaster/toaster.ts. at 12/24/2026, 7:02:19 PM Do not edit directly. */
+/* Auto-generated from toaster/toaster.ts. at 12/24/2026, 7:05:01 PM Do not edit directly. */
 var RodToaster = (function() {
 
 // \0rolldown/runtime.js
