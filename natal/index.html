@@ -96,7 +96,7 @@
       <label>Tamanho da aspa<input id="quoteMark" type="range" min="50" max="120" value="88"></label>
       <label>Distância da aspa<input id="markGap" type="range" min="40" max="90" value="60"></label>
       <label>Largura do Glória<input id="gloryWidth" type="range" min="600" max="936" value="820"></label>
-      <label>Escala da saudação<input id="footerScale" type="range" min="85" max="120" value="105"></label>
+      <label>Escala da saudação<input id="footerScale" type="range" min="85" max="140" value="115"></label>
       <label>Entrelinha da saudação<input id="footerLeading" type="range" min="55" max="85" value="64"></label>
       <label>Margem inferior mínima<input id="bottomMargin" type="range" min="45" max="130" value="80"></label>
       <button type="button" id="editorialPreset">Aplicar refinamento sugerido</button>
@@ -106,9 +106,18 @@
       <label>Fundo da Encarnação<select id="quoteBackground"><option value="paper">Papel original</option><option value="red">Carmim texturizado</option><option value="black">Preto texturizado</option></select></label>
       <label>Largura da faixa<select id="bandWidth"><option value="full">Full width</option><option value="inset">Com margens</option></select></label>
       <label>Textura da faixa<input id="bandGrain" type="range" min="0" max="35" value="16"></label>
-      <label>Respiro interno da faixa<input id="bandPadding" type="range" min="12" max="45" value="24"></label>
+      <label>Respiro interno da faixa<input id="bandPadding" type="range" min="12" max="55" value="30"></label>
       </fieldset>
-      <fieldset id="steps"><legend>Etapas da timeline</legend></fieldset>
+      <fieldset><legend>Acabamento final</legend>
+<label>Cor da faixa carmim<input id="bandColor" type="color" value="#861d2b"></label>
+<label>Espaço antes do Glória<input id="gloryGap" type="range" min="0" max="60" value="18"></label>
+<label>Alinhamento da saudação<select id="footerAlign"><option value="left">Esquerda</option><option value="center">Centro</option><option value="right">Direita</option></select></label>
+<label>Altura da fotografia<input id="photoHeight" type="range" min="240" max="400" value="330"></label>
+<label>Enquadramento horizontal<input id="photoX" type="range" min="0" max="100" value="50"></label>
+<label>Enquadramento vertical<input id="photoY" type="range" min="0" max="100" value="50"></label>
+<label>Granulação da fotografia<input id="photoGrain" type="range" min="0" max="30" value="0"></label>
+</fieldset>
+<fieldset id="steps"><legend>Etapas da timeline</legend></fieldset>
       <button type="button" id="resetSettings">Restaurar configurações</button>
     </details>
     <canvas
@@ -252,18 +261,19 @@
         x.textBaseline = "alphabetic";
         text("25.12", 72, 103, 30, sans, 700, red);
         text("NATIVITAS DOMINI", 72, 135, 25, sans, 500);
-        function headline(t, y, size, family = heading) {
+        function headline(t, y, size, family = heading, mode = "left") {
           font(size, family, 400);
           let w = x.measureText(t).width;
           let s = Math.min(size, (size * 936) / w);
-          text(t, 72, y, s, family, 400);
+          font(s,family,400);
+          text(t,aligned(mode,72,1008,x.measureText(t).width),y,s,family,400);
         }
         const titleSize=158*val("titleScale")/100;
         const titleY=255+val("mastGap");
         headline("UM MENINO",titleY,titleSize);
         headline("NOS NASCEU.",titleY+val("leading"),titleSize);
         const iw = control("photoWidth").value==="full" ? 1080 : 936,
-          ih = 330,
+          ih = val("photoHeight"),
           ratio = iw / ih,
           sw = photo.width,
           sh = photo.height;
@@ -275,8 +285,8 @@
         }
         x.drawImage(
           photo,
-          (sw - cw) / 2,
-          (sh - ch) / 2,
+          (sw - cw) * val("photoX") / 100,
+          (sh - ch) * val("photoY") / 100,
           cw,
           ch,
           (1080-iw)/2,
@@ -284,9 +294,18 @@
           iw,
           ih,
         );
+        if(val("photoGrain")>0){
+          const px=(1080-iw)/2;
+          const p=x.getImageData(px,405,iw,ih);
+          for(let i=0;i<p.data.length;i+=4){
+            const n=(random()+random()-1)*val("photoGrain");
+            for(let k=0;k<3;k++)p.data[i+k]+=n;
+          }
+          x.putImageData(p,px,405);
+        }
         const a = 110,
           max = 898;
-        let y = 790;
+        let y = 460 + ih;
         const dots = [];
         let stepIndex=0;
         function verse(t, r, opts = {}) {
@@ -371,14 +390,14 @@
         );
         font(qs, quoteFamily, 700);
         const qwidth = Math.max(x.measureText("E o Verbo se fez carne").width,x.measureText("e habitou entre nós.").width);
-        const qx = aligned(mode,174,1008,qwidth);
+        const qx = mode==="center" ? (1080-qwidth+val("markGap"))/2 : aligned(mode,174,1008,qwidth);
         const quoteInk=hasBand?"#f5f3ec":ink;
         if(hasBand){
           const bx=control("bandWidth").value==="full"?0:72;
           const by=Math.floor(y-qs-pad);
           const bw=1080-2*bx;
           const bh=Math.ceil(qs+qs*val("quoteLeading")/100+42+2*pad);
-          x.fillStyle=band==="red"?red:ink;
+          x.fillStyle=band==="red"?control("bandColor").value:ink;
           x.fillRect(bx,by,bw,bh);
           const pixels=x.getImageData(bx,by,bw,bh);
           for(let i=0;i<pixels.data.length;i+=4){
@@ -395,6 +414,7 @@
         font(23,sans,500);
         text("JOÃO 1,14",aligned(mode,qx,qx+qwidth,x.measureText("JOÃO 1,14").width),y+qs*val("quoteLeading")/100+31,23,sans,500,hasBand?quoteInk:red);
         y += qs * val("quoteLeading") / 100 + 83 + pad;
+        y += val("gloryGap");
         const gm = control("gloryAlign").value;
         font(30,serif);
         const gl = lines("Glória a Deus no mais alto dos céus e paz na terra aos homens por ele amados.",val("gloryWidth"));
@@ -402,11 +422,13 @@
         const end = y+(gl.length-1)*37;
         alignedRef("LUCAS 2,14",72,1008,end+27,gm);
         const fy = Math.min(1920-val("bottomMargin")-val("footerLeading")-49, end + val("footerGap") + 50);
-        headline("FELIZ NATAL", fy, 91*val("footerScale")/100, footerFamily);
-        headline("A VOCÊ E SUA FAMÍLIA!", fy + val("footerLeading"), 64*val("footerScale")/100, footerFamily);
+        const fm=control("footerAlign").value;
+        headline("FELIZ NATAL", fy, 91*val("footerScale")/100, footerFamily,fm);
+        headline("A VOCÊ E SUA FAMÍLIA!", fy + val("footerLeading"), 64*val("footerScale")/100, footerFamily,fm);
+        font(32,serif,500,true);
         text(
           "Um abraço de alegria e fé do Rod e família.",
-          72,
+          aligned(fm,72,1008,x.measureText("Um abraço de alegria e fé do Rod e família.").width),
           fy + val("footerLeading") + 49,
           32,
           serif,
@@ -414,7 +436,7 @@
           ink,
           true,
         );
-        if (fy < end + 70) throw new Error("Reduza os espaçamentos para caber no pôster.");
+        if (fy - 91*val("footerScale")/100 < end + 30) throw new Error("Reduza os espaçamentos para caber no pôster.");
       }
       async function start() {
         await photo.decode();
@@ -455,7 +477,7 @@
         }
       }
       control("editorialPreset").onclick=()=>{
-        const preset={noise:14,texture:65,titleScale:103,mastGap:8,dotSize:3.5,threadWidth:1,quoteMark:88,markGap:60,gloryWidth:820,footerScale:108,footerLeading:64,bottomMargin:80,quoteAlign:"center",gloryAlign:"center"};
+        const preset={noise:14,texture:65,titleScale:103,mastGap:8,dotSize:3.5,threadWidth:1,quoteMark:88,markGap:60,gloryWidth:820,footerScale:115,bandPadding:30,gloryGap:18,bandColor:"#861d2b",footerLeading:64,bottomMargin:80,quoteAlign:"center",gloryAlign:"center"};
         for(const [id,value] of Object.entries(preset))control(id).value=value;
         persist();refresh();
       };
