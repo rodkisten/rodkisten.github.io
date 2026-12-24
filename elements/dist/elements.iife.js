@@ -1,4 +1,4 @@
-/* Auto-generated from elements/elements.ts. at 12/22/2026, 9:33:48 AM Do not edit directly. */
+/* Auto-generated from elements/elements.ts. at 12/24/2026, 7:00:30 PM Do not edit directly. */
 var RodElements = (function() {
 
 // \0rolldown/runtime.js
@@ -18,8 +18,7 @@ var RodElements = (function() {
 	};
 
 // elements/elements.ts
-	var elements_exports = /* @__PURE__ */ __exportAll({});
-	/**
+/**
 	* RodElements v1.2.0
 	*
 	* Ultra-small, strict, cross-realm-safe DOM factory optimized for hot-path
@@ -92,6 +91,7 @@ var RodElements = (function() {
 	*
 	* @license MIT
 	*/
+	var elements_exports = /* @__PURE__ */ __exportAll({});
 	(function installRodElements(factory) {
 		"use strict";
 		const VERSION = "1.2.0";
