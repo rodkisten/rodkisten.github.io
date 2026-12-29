@@ -2,7 +2,7 @@
 
 ## Project Universe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 20 open PRs, 3 healthy, 5 failing" src="assets/projects/universe-light.svg" width="800"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/universe-dark.svg"><img alt="Project Universe: 10 projects, 18 open PRs, 4 healthy, 4 failing" src="assets/projects/universe-light.svg" width="800"></picture>
 
 A living dashboard of public projects. CI reflects recent default-branch workflows; preview links require successful GitHub deployments.
 
@@ -18,9 +18,9 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 [Repository](https://github.com/rodkisten/jardim) · [All PRs](https://github.com/rodkisten/jardim/pulls) · [Issues](https://github.com/rodkisten/jardim/issues) · [Actions](https://github.com/rodkisten/jardim/actions)
 
-**Pull requests:** rodkisten/jardim#117 · rodkisten/jardim#116 · rodkisten/jardim#115 · rodkisten/jardim#67
+**Pull requests:** rodkisten/jardim#115 · rodkisten/jardim#67
 
-**Recent workflows:** [🌱 Jardim · 117/merge · pull\_request · success](https://github.com/rodkisten/jardim/actions/runs/52330992220) · [🌻 Jardim · PR preview · success](https://github.com/rodkisten/jardim/actions/runs/52330992167) · [🌱 Jardim · main · push · failure](https://github.com/rodkisten/jardim/actions/runs/52313349255)
+**Recent workflows:** [🌻 LIFE · Native validation · failure](https://github.com/rodkisten/jardim/actions/runs/52421311946) · [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/52401519602) · [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/52401519554)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -36,7 +36,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#179 · rodkisten/userscripts-cf#178
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/52337249556) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/52116766808) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50292780810)
+**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/52421926769) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/52342087743) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50292780810)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
@@ -74,7 +74,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/github#22 · rodkisten/github#21
 
-**Recent workflows:** [🧬 Code Standards · success](https://github.com/rodkisten/github/actions/runs/51616495130) · [🚀 \[main\] · Execução manual por @rodkisten · success](https://github.com/rodkisten/github/actions/runs/51616495109) · [🧪 Validate TypeScript Actions · success](https://github.com/rodkisten/github/actions/runs/51616495101)
+**Recent workflows:** [🔐 Dependency audit · success](https://github.com/rodkisten/github/actions/runs/52375299249) · [🧬 Code Standards · success](https://github.com/rodkisten/github/actions/runs/51616495130) · [🚀 \[main\] · Execução manual por @rodkisten · success](https://github.com/rodkisten/github/actions/runs/51616495109)
 
 <a href="https://github.com/rodkisten/ejc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/ejc-dark.svg"><img alt="EJC project status" src="assets/projects/ejc-light.svg" width="800"></picture></a>
 
