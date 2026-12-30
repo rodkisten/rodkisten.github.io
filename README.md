@@ -20,7 +20,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/jardim#115 · rodkisten/jardim#67
 
-**Recent workflows:** [🌱 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/52529445411) · [🚀 Jardim · main · push · success](https://github.com/rodkisten/jardim/actions/runs/52529445384) · [🌻 LIFE · Native validation · success](https://github.com/rodkisten/jardim/actions/runs/52529445366)
+**Recent workflows:** [🌱 Jardim · main · push · in\_progress](https://github.com/rodkisten/jardim/actions/runs/52801378338) · [🌻 LIFE · Native validation · in\_progress](https://github.com/rodkisten/jardim/actions/runs/52801378278) · [🚀 Jardim · main · push · pending](https://github.com/rodkisten/jardim/actions/runs/52801378245)
 
 <a href="https://github.com/rodkisten/photointel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/photointel-dark.svg"><img alt="PhotoIntel project status" src="assets/projects/photointel-light.svg" width="800"></picture></a>
 
@@ -36,7 +36,7 @@ A living dashboard of public projects. CI reflects recent default-branch workflo
 
 **Pull requests:** rodkisten/userscripts-cf#179 · rodkisten/userscripts-cf#178
 
-**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/52743726367) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/52549816747) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50292780810)
+**Recent workflows:** [📝 Review annotations · schedule · success](https://github.com/rodkisten/userscripts-cf/actions/runs/52823349534) · [🧹 US · Preview Garbage Collection · success](https://github.com/rodkisten/userscripts-cf/actions/runs/52770723523) · [🧪 X3 · success](https://github.com/rodkisten/userscripts-cf/actions/runs/50292780810)
 
 <a href="https://github.com/rodkisten/shell"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/shell-dark.svg"><img alt="Shell project status" src="assets/projects/shell-light.svg" width="800"></picture></a>
 
